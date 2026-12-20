@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440">
+  <defs>
+    <filter id="sh3" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1B1713" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1000" height="440" fill="#F5F0E6"/>
+
+  <rect x="0" y="0" width="1000" height="58" fill="#1B1713"/>
+  <text x="22" y="24" font-family="Menlo, monospace" font-size="11" font-weight="bold" fill="#D6B880">MAP 3 · GEORGIAN LONDON (1710–1731) — ACTUAL WALKING DISTANCES &amp; EVIDENCE TIERS</text>
+  <text x="22" y="45" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#EFE8DA">Pedestrian distances computed via OpenStreetMap foot routing; dashed frames mark indexed/inferred links pending original LMA register scans.</text>
+
+  <path d="M 0 364 Q 330 344, 610 358 T 1000 348 L 1000 392 L 0 392 Z" fill="#D7E5EC"/>
+  <text x="500" y="376" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1B4965">River Thames — Jonathan Forward's convict ships sailed downriver from Blackwall to Virginia</text>
+
+  <path d="M 85 202 Q 485 152, 890 198" fill="none" stroke="#B8AA93" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="802" y="176" font-family="Menlo, monospace" font-size="10.5" fill="#7D705F">OLD LONDON WALL</text>
+
+  <path d="M 332 126 Q 430 132, 514 152" fill="none" stroke="#82581B" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <rect x="358" y="96" width="136" height="24" rx="3" fill="#FBF4E4" stroke="#D9C295"/>
+  <text x="426" y="112" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#82581B">1.08 mi walk</text>
+
+  <path d="M 526 160 C 566 206, 612 228, 666 254" fill="none" stroke="#94291E" stroke-width="3.2" stroke-dasharray="6 4"/>
+  <rect x="394" y="206" width="176" height="24" rx="3" fill="#F6E9E7" stroke="#DFB4AE"/>
+  <text x="482" y="222" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#94291E">0.67 mi (1,187 yd) walk</text>
+
+  <path d="M 664 264 C 555 274, 445 274, 344 266" fill="none" stroke="#1B4965" stroke-width="3" stroke-dasharray="5 4"/>
+  <rect x="412" y="284" width="182" height="24" rx="3" fill="#E7F0F4" stroke="#B3CDDC"/>
+  <text x="503" y="300" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" font-weight="bold" fill="#1B4965">0.82 mi (1,444 yd) walk</text>
+
+  <!-- Pin 1A: Wood's Close -->
+  <circle cx="326" cy="126" r="9" fill="#FBF8F1" stroke="#82581B" stroke-width="3" stroke-dasharray="4 2"/>
+  <rect x="20" y="74" width="290" height="104" rx="4" fill="#FBF8F1" stroke="#82581B" stroke-width="1.6" stroke-dasharray="5 3" filter="url(#sh3)"/>
+  <text x="32" y="92" font-family="Menlo, monospace" font-size="9.5" font-weight="bold" fill="#82581B">PRINTED REGISTERS · INFERRED LINK</text>
+  <text x="32" y="111" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#1B1713">Wood's Close, Clerkenwell</text>
+  <text x="32" y="128" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">1715/16 &amp; Dec 1719 Susannas (John &amp; Mary)</text>
+  <text x="32" y="143" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">Burials: John Seveer (Jun 1718) &amp; John Sovere</text>
+  <text x="32" y="158" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">(Jun 1721) — relationship needs LMA scan.</text>
+
+  <!-- Pin 1B: St. Giles Cripplegate — CLEANLY SEPARATED (card at x=550, pin at x=524!) -->
+  <circle cx="524" cy="154" r="9.5" fill="#FBF8F1" stroke="#2D5A3D" stroke-width="3" stroke-dasharray="4 2"/>
+  <rect x="550" y="70" width="272" height="84" rx="4" fill="#FBF8F1" stroke="#2D5A3D" stroke-width="1.6" stroke-dasharray="5 3" filter="url(#sh3)"/>
+  <text x="562" y="88" font-family="Menlo, monospace" font-size="9.5" font-weight="bold" fill="#2D5A3D">INDEXED · ORIGINAL SCAN NEEDED</text>
+  <text x="562" y="107" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#1B1713">St. Giles-without-Cripplegate</text>
+  <text x="562" y="124" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">Valentine bapt. 1 Feb 1712/13 (wheelwright);</text>
+  <text x="562" y="139" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">Mary 'Seveer' (1710); 1709 'gardener' John.</text>
+
+  <!-- Pin 2: St. Michael's Cornhill -->
+  <circle cx="674" cy="260" r="9.5" fill="#94291E" stroke="#FBF8F1" stroke-width="3"/>
+  <rect x="696" y="212" width="284" height="96" rx="4" fill="#FBF8F1" stroke="#94291E" stroke-width="1.8" filter="url(#sh3)"/>
+  <text x="708" y="230" font-family="Menlo, monospace" font-size="9.5" font-weight="bold" fill="#94291E">VERBATIM TRANSCRIPT · 1 MAR 1730/31</text>
+  <text x="708" y="249" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#1B1713">St. Michael's Cornhill</text>
+  <text x="708" y="266" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">'Valentine Seveer' arrested at Welsh Society</text>
+  <text x="708" y="281" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">crowd. None named Sevier in 1546–1754</text>
+  <text x="708" y="296" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">printed registers or 1695 City census.</text>
+
+  <!-- Pin 3: Old Bailey & Newgate -->
+  <circle cx="332" cy="266" r="9.5" fill="#1B4965" stroke="#FBF8F1" stroke-width="3"/>
+  <rect x="20" y="212" width="292" height="96" rx="4" fill="#FBF8F1" stroke="#1B4965" stroke-width="1.8" filter="url(#sh3)"/>
+  <text x="32" y="230" font-family="Menlo, monospace" font-size="9.5" font-weight="bold" fill="#1B4965">VERBATIM TRANSCRIPT · APR–MAY 1731</text>
+  <text x="32" y="249" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#1B1713">Old Bailey &amp; Newgate Prison</text>
+  <text x="32" y="266" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">Trial t17310428-16: guilty to 10d (spared</text>
+  <text x="32" y="281" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">hanging) → discretionary 7-year transportation</text>
+  <text x="32" y="296" font-family="Helvetica, sans-serif" font-size="11.5" fill="#4A4138">(4 Geo. I c. 11). Identity w/ VA Sevier: OPEN.</text>
+
+  <rect x="0" y="392" width="1000" height="48" fill="#EFE8DA" stroke="#D6CBB8" stroke-width="1"/>
+  <circle cx="30" cy="416" r="6" fill="#1B4965" stroke="#FBF8F1" stroke-width="1.8"/>
+  <text x="44" y="420" font-family="Helvetica, sans-serif" font-size="11.5" fill="#2D2620">Solid pin &amp; border = Verbatim 1731 printed transcript</text>
+  <circle cx="384" cy="416" r="6" fill="#FBF8F1" stroke="#2D5A3D" stroke-width="2.2" stroke-dasharray="3 2"/>
+  <text x="398" y="420" font-family="Helvetica, sans-serif" font-size="11.5" fill="#2D2620">Dashed pin &amp; border = Parish index / inferred link (original LMA scans still needed)</text>
+</svg>
