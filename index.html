@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Sieve-Maker, the Pickpocket (Maybe), and the Saint — Rethinking the Sevier Family Story</title>
-<meta name="description" content="Testing the famous Basque Casa de Xavier legend of Gov. John Sevier against 1474 English court rolls, his own son's 1839 statement, 1731 Old Bailey records, and 1749 Virginia land grants.">
+<meta name="description" content="Testing the famous Basque Casa de Xavier legend of Gov. John Sevier against his own son's 1839 statement, 1474 English court rolls, 1731 Old Bailey transcripts, and 1749 Virginia land grants.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://dhdrew.github.io/sevier-origin-note/">
 <meta property="og:title" content="The Sieve-Maker, the Pickpocket (Maybe), and the Saint — Rethinking the Sevier Family Story">
@@ -41,7 +41,7 @@
     --serif: 'Newsreader', 'Iowan Old Style', Georgia, serif;
     --sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-    --col: 770px;
+    --col: 760px;
     --wide: 1080px;
   }
 
@@ -52,14 +52,14 @@
     background: var(--paper);
     color: var(--ink);
     font-family: var(--sans);
-    font-size: 17px;
-    line-height: 1.68;
+    font-size: 17.5px;
+    line-height: 1.7;
     -webkit-font-smoothing: antialiased;
   }
   a { color: var(--blue); text-decoration: underline; text-underline-offset: 2.5px; text-decoration-thickness: 1px; }
   a:hover { color: var(--wax); }
   img { max-width: 100%; height: auto; }
-  code { font-family: var(--mono); font-size: 0.88em; background: var(--recess); padding: 1px 5px; border-radius: 2px; }
+  code { font-family: var(--mono); font-size: 0.85em; background: var(--recess); padding: 1px 5px; border-radius: 2px; }
 
   .topbar {
     position: sticky;
@@ -115,12 +115,12 @@
   .hero {
     background: var(--sheet);
     border-bottom: 1px solid var(--rule-strong);
-    padding: 42px 0 38px;
+    padding: 44px 0 38px;
   }
   .hero-split {
     display: grid;
     grid-template-columns: 1.45fr 0.75fr;
-    gap: 34px;
+    gap: 36px;
     align-items: center;
   }
   .eyebrow {
@@ -134,18 +134,18 @@
   }
   h1 {
     font-family: var(--serif);
-    font-size: clamp(32px, 4.6vw, 50px);
+    font-size: clamp(33px, 4.6vw, 51px);
     font-weight: 600;
     line-height: 1.07;
     letter-spacing: -0.02em;
-    margin: 0 0 16px;
+    margin: 0 0 18px;
     color: var(--ink);
   }
   h1 em { font-style: italic; font-weight: 500; }
   .dek {
     font-family: var(--serif);
-    font-size: clamp(18px, 1.95vw, 21px);
-    line-height: 1.46;
+    font-size: clamp(18.5px, 2vw, 21.5px);
+    line-height: 1.48;
     color: var(--ink-2);
     margin: 0 0 18px;
   }
@@ -153,9 +153,9 @@
     background: var(--paper);
     border-left: 3.5px solid var(--ochre);
     padding: 12px 16px;
-    font-size: 14.5px;
+    font-size: 14.8px;
     color: var(--ink-2);
-    line-height: 1.55;
+    line-height: 1.56;
   }
   .hero-portrait {
     background: var(--paper);
@@ -175,16 +175,16 @@
   }
   .hero-portrait figcaption {
     margin-top: 8px;
-    font-size: 12.5px;
+    font-size: 12.8px;
     color: var(--ink-3);
-    line-height: 1.42;
+    line-height: 1.44;
   }
 
   .status-strip {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
-    margin-top: 26px;
+    margin-top: 28px;
     padding-top: 22px;
     border-top: 1px solid var(--rule);
   }
@@ -192,7 +192,7 @@
     background: var(--paper);
     border: 1px solid var(--rule-strong);
     border-top: 3px solid var(--sage);
-    padding: 13px 15px;
+    padding: 14px 16px;
   }
   .status-card.probable { border-top-color: var(--blue); }
   .status-card.open { border-top-color: var(--ochre); }
@@ -207,35 +207,19 @@
   }
   .status-card.probable .status-tag { color: var(--blue); }
   .status-card.open .status-tag { color: var(--ochre); }
-  .status-card h3 { font-family: var(--serif); font-size: 17px; margin: 0 0 5px; line-height: 1.2; }
-  .status-card p { font-size: 13.8px; margin: 0; color: var(--ink-2); line-height: 1.45; }
-
-  .primer-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    margin-top: 14px;
-  }
-  .primer-box {
-    background: var(--recess);
-    border: 1px solid var(--rule);
-    padding: 10px 14px;
-    font-size: 13.2px;
-    color: var(--ink-2);
-    line-height: 1.48;
-  }
-  .primer-box strong { color: var(--ink); }
+  .status-card h3 { font-family: var(--serif); font-size: 17.5px; margin: 0 0 5px; line-height: 1.22; }
+  .status-card p { font-size: 14px; margin: 0; color: var(--ink-2); line-height: 1.48; }
 
   .cast-strip {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
-    margin-top: 16px;
+    margin-top: 14px;
   }
   .cast-pill {
     background: var(--sheet);
     border: 1px solid var(--rule);
-    padding: 12px 14px;
+    padding: 13px 15px;
   }
   .cast-pill .who {
     font-family: var(--mono);
@@ -249,8 +233,8 @@
   .cast-pill.wax .who { color: var(--wax); }
   .cast-pill.sage .who { color: var(--sage); }
   .cast-pill.ochre .who { color: var(--ochre); }
-  .cast-pill h3 { font-family: var(--serif); font-size: 16.5px; margin: 0 0 4px; line-height: 1.2; }
-  .cast-pill p { font-size: 13.3px; margin: 0; color: var(--ink-2); line-height: 1.42; }
+  .cast-pill h3 { font-family: var(--serif); font-size: 16.5px; margin: 0 0 4px; line-height: 1.22; }
+  .cast-pill p { font-size: 13.5px; margin: 0; color: var(--ink-2); line-height: 1.44; }
 
   .tier-badge {
     display: inline-block;
@@ -268,7 +252,7 @@
   .tier-badge.open { background: var(--ochre-bg); color: var(--ochre); border: 1px solid var(--ochre-bd); }
 
   section.chapter {
-    padding: 52px 0 8px;
+    padding: 54px 0 10px;
     scroll-margin-top: 56px;
   }
   .ch-num {
@@ -282,32 +266,32 @@
   }
   h2 {
     font-family: var(--serif);
-    font-size: clamp(26px, 3.2vw, 35px);
+    font-size: clamp(27px, 3.2vw, 36px);
     font-weight: 600;
-    line-height: 1.14;
-    margin: 0 0 14px;
+    line-height: 1.15;
+    margin: 0 0 16px;
     color: var(--ink);
   }
   h3 {
     font-family: var(--serif);
-    font-size: 21px;
+    font-size: 22px;
     font-weight: 600;
-    line-height: 1.25;
-    margin: 26px 0 8px;
+    line-height: 1.26;
+    margin: 28px 0 10px;
     color: var(--ink);
   }
-  p { margin: 0 0 16px; }
-  .lead { font-size: 18px; color: var(--ink-2); line-height: 1.58; }
+  p { margin: 0 0 17px; }
+  .lead { font-size: 18.5px; color: var(--ink-2); line-height: 1.6; }
 
   .context-note {
     background: var(--sheet);
     border: 1px solid var(--rule-strong);
     border-left: 3.5px solid var(--blue);
-    padding: 15px 18px;
-    margin: 20px 0;
-    font-size: 15px;
+    padding: 16px 19px;
+    margin: 22px 0;
+    font-size: 15.5px;
     color: var(--ink-2);
-    line-height: 1.56;
+    line-height: 1.58;
   }
   .context-note.ochre { border-left-color: var(--ochre); background: #FAF6EC; }
   .context-note.sage { border-left-color: var(--sage); }
@@ -334,7 +318,7 @@
     border-bottom: 1px solid var(--rule);
     cursor: zoom-in;
   }
-  .versus-body { padding: 16px 18px; }
+  .versus-body { padding: 17px 19px; }
   .versus-tag {
     font-family: var(--mono);
     font-size: 10.5px;
@@ -345,15 +329,14 @@
     margin-bottom: 5px;
   }
   .versus-card.blue .versus-tag { color: var(--blue); }
-  .versus-card.sage .versus-tag { color: var(--sage); }
-  .versus-body h4 { font-family: var(--serif); font-size: 19px; margin: 0 0 6px; line-height: 1.25; }
-  .versus-body p { font-size: 14.5px; color: var(--ink-2); margin: 0; line-height: 1.52; }
+  .versus-body h4 { font-family: var(--serif); font-size: 19.5px; margin: 0 0 7px; line-height: 1.25; }
+  .versus-body p { font-size: 15px; color: var(--ink-2); margin: 0; line-height: 1.55; }
 
   .ink-exhibit {
     background: var(--sheet);
     border: 1px solid var(--rule-strong);
     border-top: 3.5px solid var(--blue);
-    margin: 26px 0;
+    margin: 28px 0;
     box-shadow: 0 6px 20px rgba(27,23,19,0.05);
   }
   .ink-exhibit.wax { border-top-color: var(--wax); }
@@ -398,9 +381,9 @@
     padding: 10px 18px;
     background: #F4EFE3;
     border-bottom: 1px solid var(--rule);
-    font-size: 13.8px;
+    font-size: 14px;
     color: var(--ink-2);
-    line-height: 1.5;
+    line-height: 1.52;
   }
   .trans-line strong { font-family: var(--mono); font-size: 11px; text-transform: uppercase; color: var(--ink-3); margin-right: 6px; }
   .decoder-grid {
@@ -413,7 +396,7 @@
   .dec-item {
     background: var(--paper);
     border: 1px solid var(--rule);
-    padding: 11px 13px;
+    padding: 12px 14px;
   }
   .dec-num {
     display: inline-block;
@@ -438,10 +421,10 @@
   }
   .dec-en {
     display: block;
-    font-size: 14px;
+    font-size: 14.3px;
     color: var(--ink-2);
     margin-top: 5px;
-    line-height: 1.42;
+    line-height: 1.45;
   }
   .ink-foot {
     padding: 11px 18px;
@@ -452,7 +435,7 @@
     align-items: center;
     flex-wrap: wrap;
     gap: 10px;
-    font-size: 13px;
+    font-size: 13.5px;
     color: var(--ink-3);
   }
   .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -473,31 +456,31 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px;
-    margin: 22px 0;
+    margin: 24px 0;
   }
   .myth-steps.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .myth-step {
     background: var(--sheet);
     border: 1px solid var(--rule-strong);
-    padding: 15px 16px;
+    padding: 16px 17px;
   }
   .myth-year {
     font-family: var(--mono);
-    font-size: 11.5px;
+    font-size: 11px;
     font-weight: 600;
     color: var(--wax);
     margin-bottom: 5px;
   }
   .myth-step.sage .myth-year { color: var(--sage); }
   .myth-step.blue .myth-year { color: var(--blue); }
-  .myth-step h4 { font-family: var(--serif); font-size: 17.5px; margin: 0 0 6px; line-height: 1.22; }
-  .myth-step p { font-size: 13.8px; margin: 0; color: var(--ink-2); line-height: 1.48; }
+  .myth-step h4 { font-family: var(--serif); font-size: 17.5px; margin: 0 0 6px; line-height: 1.24; }
+  .myth-step p { font-size: 14px; margin: 0; color: var(--ink-2); line-height: 1.5; }
 
   .data-table {
     width: 100%;
     border-collapse: collapse;
-    margin: 18px 0;
-    font-size: 14.5px;
+    margin: 20px 0;
+    font-size: 14.8px;
     background: var(--sheet);
     border: 1px solid var(--rule-strong);
   }
@@ -514,11 +497,11 @@
     border-bottom: 1px solid var(--rule-strong);
   }
   .data-table td {
-    padding: 9px 12px;
+    padding: 10px 12px;
     border-bottom: 1px solid var(--rule);
     color: var(--ink-2);
     vertical-align: top;
-    line-height: 1.45;
+    line-height: 1.48;
   }
   .data-table tr:last-child td { border-bottom: none; }
   .data-table strong { color: var(--ink); }
@@ -527,7 +510,7 @@
     background: var(--sheet);
     border: 1px solid var(--rule-strong);
     padding: 16px 18px;
-    margin: 24px 0;
+    margin: 26px 0;
   }
   .map-head {
     display: flex;
@@ -545,32 +528,38 @@
     border: 1px solid var(--rule);
     cursor: zoom-in;
   }
+  .map-cap {
+    font-size: 14px;
+    color: var(--ink-3);
+    margin: 10px 0 0;
+    line-height: 1.5;
+  }
 
   .verdict-scale {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 14px;
-    margin: 20px 0;
+    margin: 22px 0;
   }
   .v-card {
-    padding: 16px 18px;
+    padding: 17px 19px;
     border: 1px solid var(--rule-strong);
     background: var(--sheet);
   }
   .v-card.gallows { background: var(--wax-bg); border-color: var(--wax-bd); }
   .v-card.ship { background: var(--blue-bg); border-color: var(--blue-bd); }
-  .v-num { font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1.1; margin-bottom: 4px; }
+  .v-num { font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1.1; margin-bottom: 5px; }
   .v-card.gallows .v-num { color: var(--wax); }
   .v-card.ship .v-num { color: var(--blue); }
-  .v-card h4 { font-family: var(--serif); font-size: 17px; margin: 0 0 5px; }
-  .v-card p { font-size: 14px; margin: 0; color: var(--ink-2); line-height: 1.46; }
+  .v-card h4 { font-family: var(--serif); font-size: 17.5px; margin: 0 0 6px; }
+  .v-card p { font-size: 14.5px; margin: 0; color: var(--ink-2); line-height: 1.5; }
 
   .quote-box {
     background: var(--sheet);
     border: 1px solid var(--rule-strong);
     border-left: 4px solid var(--wax);
-    padding: 18px 22px;
-    margin: 22px 0;
+    padding: 19px 22px;
+    margin: 24px 0;
   }
   .quote-box.blue { border-left-color: var(--blue); }
   .quote-box.sage { border-left-color: var(--sage); }
@@ -587,13 +576,13 @@
   .quote-box.sage .quote-label { color: var(--sage); }
   .quote-text {
     font-family: var(--serif);
-    font-size: 18.2px;
-    line-height: 1.52;
+    font-size: 18.5px;
+    line-height: 1.54;
     font-style: italic;
     color: var(--ink);
     margin: 0 0 10px;
   }
-  .quote-src { font-size: 13px; color: var(--ink-3); }
+  .quote-src { font-size: 13.5px; color: var(--ink-3); line-height: 1.48; }
 
   .tab-bar {
     display: flex;
@@ -621,7 +610,7 @@
   .tab-card {
     background: var(--sheet);
     border: 1px solid var(--rule-strong);
-    padding: 18px 20px;
+    padding: 19px 21px;
   }
   .tab-subhead {
     font-family: var(--mono);
@@ -630,38 +619,38 @@
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: var(--sage);
-    margin: 0 0 8px;
+    margin: 0 0 9px;
   }
-  .tab-subhead.neutral { color: var(--blue); margin-top: 16px; }
+  .tab-subhead.neutral { color: var(--blue); margin-top: 18px; }
   .tab-card ol, .tab-card ul { margin: 0; padding-left: 20px; }
-  .tab-card li { margin-bottom: 8px; font-size: 15px; color: var(--ink-2); }
+  .tab-card li { margin-bottom: 9px; font-size: 15.2px; color: var(--ink-2); line-height: 1.54; }
   .tab-card li:last-child { margin-bottom: 0; }
 
   .trust-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px;
-    margin: 22px 0;
+    margin: 24px 0;
   }
   .trust-card {
     background: var(--sheet);
     border: 1px solid var(--rule-strong);
-    padding: 15px 17px;
+    padding: 16px 18px;
   }
-  .trust-card h4 { font-family: var(--serif); font-size: 17px; margin: 8px 0 6px; }
-  .trust-card ul { margin: 0; padding-left: 17px; font-size: 13.5px; color: var(--ink-2); }
-  .trust-card li { margin-bottom: 5px; }
+  .trust-card h4 { font-family: var(--serif); font-size: 17.5px; margin: 9px 0 7px; }
+  .trust-card ul { margin: 0; padding-left: 17px; font-size: 14px; color: var(--ink-2); line-height: 1.48; }
+  .trust-card li { margin-bottom: 6px; }
 
   .order-box {
     background: #1B1713;
     color: #F5F0E6;
-    padding: 24px 26px;
-    margin: 26px 0;
+    padding: 25px 27px;
+    margin: 28px 0;
     border: 1px solid #3A3229;
   }
   .order-box .eyebrow { color: #E5B971; }
   .order-box h3 { color: #FBF8F1; margin: 0 0 10px; }
-  .order-box p { color: #DED4C3; font-size: 15px; }
+  .order-box p { color: #DED4C3; font-size: 15.2px; line-height: 1.58; }
   .order-box a { color: #9FD0EB; }
   .order-code {
     background: #28221C;
@@ -678,7 +667,7 @@
     width: 100%;
     border-collapse: collapse;
     margin: 16px 0 18px;
-    font-size: 14px;
+    font-size: 14.3px;
     background: #25201A;
     border: 1px solid #4A4035;
   }
@@ -692,10 +681,11 @@
     border-bottom: 1px solid #4A4035;
   }
   .outcome-table td {
-    padding: 8px 11px;
+    padding: 9px 11px;
     color: #EAE1D2;
     border-bottom: 1px solid #383028;
     vertical-align: top;
+    line-height: 1.48;
   }
   .outcome-table tr:last-child td { border-bottom: none; }
   .copy-btn {
@@ -740,7 +730,7 @@
     white-space: nowrap;
   }
   details.drawer[open] summary::after { content: "Hide details −"; }
-  .drawer-body { padding: 18px 20px; font-size: 15px; color: var(--ink-2); }
+  .drawer-body { padding: 18px 20px; font-size: 15.2px; color: var(--ink-2); line-height: 1.58; }
 
   .fp-pair {
     display: grid;
@@ -763,18 +753,18 @@
     margin-bottom: 8px;
   }
   .fp-card h5 { font-family: var(--serif); font-size: 16px; margin: 0 0 4px; color: var(--ink); }
-  .fp-card p { font-size: 13.5px; margin: 0; line-height: 1.45; }
+  .fp-card p { font-size: 13.8px; margin: 0; line-height: 1.46; }
 
   footer {
     margin-top: 56px;
-    padding: 28px 0 46px;
+    padding: 30px 0 48px;
     border-top: 1px solid var(--rule-strong);
     background: var(--sheet);
-    font-size: 13.8px;
+    font-size: 14px;
     color: var(--ink-3);
-    line-height: 1.55;
+    line-height: 1.58;
   }
-  footer p { margin: 0 0 10px; }
+  footer p { margin: 0 0 11px; }
   footer p:last-child { margin-bottom: 0; }
 
   .lightbox {
@@ -802,7 +792,7 @@
     color: #EAE1D2;
     font-size: 14.5px;
     text-align: center;
-    line-height: 1.45;
+    line-height: 1.46;
   }
   .lightbox-close {
     position: fixed;
@@ -819,7 +809,7 @@
   }
 
   @media (max-width: 860px) {
-    .hero-split, .status-strip, .primer-row, .cast-strip, .versus-grid, .myth-steps, .myth-steps.four, .verdict-scale, .trust-grid, .fp-pair {
+    .hero-split, .status-strip, .cast-strip, .versus-grid, .myth-steps, .myth-steps.four, .verdict-scale, .trust-grid, .fp-pair {
       grid-template-columns: 1fr;
     }
     .topbar-inner { flex-direction: column; align-items: flex-start; padding: 8px 16px; gap: 2px; }
@@ -835,11 +825,12 @@
     <a class="brand" href="#top">The Sevier Family Story</a>
     <nav class="nav-links" aria-label="Story chapters">
       <a href="#myth">1. The 1851 Myth</a>
-      <a href="#spain">2. Navarre &amp; DNA</a>
+      <a href="#spain">2. Spain &amp; DNA</a>
       <a href="#english">3. Sieve-Makers</a>
       <a href="#london">4. 1731 London</a>
       <a href="#virginia">5. Virginia</a>
       <a href="#verdict">6. What's Next</a>
+      <a href="#receipts">Receipts</a>
     </nav>
   </div>
 </header>
@@ -851,45 +842,35 @@
         <div class="eyebrow">A Family History Detective Story · 1474–1851</div>
         <h1>The Sieve-Maker, the Pickpocket <em>(Maybe)</em>, and the Saint</h1>
         <p class="dek">
-          For more than a century, Tennessee history books told a sweeping tale: that Governor John Sevier's family descended from Basque aristocrats related to St. Francis Xavier who fled religious persecution in France. When we checked his own son's 1839 statement, medieval English court rolls, Spanish and French archive catalogues, and 1731 London trial records, a far more grounded — and far more human — story emerged.
+          For more than a century, Tennessee history books told a grand story: that Governor John Sevier's family descended from Basque aristocrats of the <em>Casa de Xavier</em> who fled religious persecution in France. When we went back to his own son's 1839 statement, medieval English court rolls, Spanish archives, and 1731 London trial records, a quieter and far more interesting story stepped off the page.
         </p>
         <div class="family-note">
-          <strong>A quick note for family &amp; curious readers:</strong> Every historic exhibit and map below is clickable to zoom, and every claim is tagged by how we checked it — separating what we verified in original manuscript scans from printed transcripts and open leads.
+          <strong>How to read this page:</strong> You don't need to know medieval Latin or read 18th-century cursive. Every manuscript and map below clicks open to full screen, and each claim is tagged so you can tell at a glance what we checked in original scans, what comes from scholarly editions, and what is still waiting in London.
         </div>
       </div>
       <figure class="hero-portrait">
-        <img src="dossier_assets/historical/portrait_john_sevier.jpg" alt="1791 oil portrait of Gov. John Sevier by Charles Willson Peale" data-zoom="Gov. John Sevier (1745–1815), painted from life in 1791 by Charles Willson Peale (Tennessee Historical Society / Tennessee State Museum, THS 1.849; via TSLA Digital Tennessee ID 38261, Public Domain). Note: the three metallic stars on his shoulder epaulette are genuinely on Peale's painting despite his 1791 Brigadier General commission.">
+        <img src="dossier_assets/historical/portrait_john_sevier.jpg" alt="1791 oil portrait of Gov. John Sevier by Charles Willson Peale" data-zoom="Gov. John Sevier (1745–1815), painted from life in 1791 by Charles Willson Peale (Tennessee Historical Society / Tennessee State Museum, THS 1.849; via TSLA Digital Tennessee ID 38261, Public Domain). The three metallic stars on his shoulder epaulette are genuinely on Peale's canvas despite his 1791 Brigadier General commission.">
         <figcaption>
-          <strong>Gov. John Sevier</strong> (1745–1815), first Governor of Tennessee. Authentic 1791 life portrait by Charles Willson Peale (Tennessee State Museum, <code>THS 1.849</code>).
+          <strong>Gov. John Sevier</strong> (1745–1815), Revolutionary War commander at Kings Mountain and Tennessee's first governor. Painted from life in 1791 by Charles Willson Peale (<code>THS 1.849</code>).
         </figcaption>
       </figure>
     </div>
 
-    <!-- Immediate 3-Rung Status Box -->
     <div class="status-strip" aria-label="Where the evidence stands">
       <div class="status-card">
         <div class="status-tag">1. Established</div>
-        <h3>The Surname Is Native English</h3>
-        <p>No primary evidence supports the Basque <em>Casa de Xavier</em> legend; John Sevier's own son wrote in 1839 that the family came from <strong>England</strong>, where the occupational name <em>Syuyer / Sevier</em> ("sieve-maker") existed by <strong>1474</strong>.</p>
+        <h3>The surname is English</h3>
+        <p>No primary evidence ties our family to Spain's <em>Casa de Xavier</em>. John Sevier's own son said in 1839 that the family came from England, where <em>Syuyer / Sevier</em> ("sieve-maker") appears in court rolls by 1474.</p>
       </div>
       <div class="status-card probable">
         <div class="status-tag">2. Probable</div>
-        <h3>Valentine Came From London</h3>
-        <p>Both early 1851 print accounts and St. Giles-without-Cripplegate parish indexes point to a London birth around <strong>February 1712/13</strong> — though the original London register images still need to be inspected.</p>
+        <h3>Valentine was born in London</h3>
+        <p>Early 1851 print accounts and St. Giles-without-Cripplegate parish indexes point to a London baptism in February 1713, though the original London register pages remain to be inspected.</p>
       </div>
       <div class="status-card open">
-        <div class="status-tag">3. Open Lead (Unproved)</div>
-        <h3>Was He the 1731 Pickpocket?</h3>
-        <p>A Londoner of the rare matching name <em>Valentine Seveer</em> was sentenced to 7-year transportation to America in April 1731. The timing and rarity fit tightly, but identity with Tennessee's Valentine Sevier is <strong>not yet proved</strong>.</p>
-      </div>
-    </div>
-
-    <div class="primer-row">
-      <div class="primer-box">
-        <strong>Reading pre-1752 dates:</strong> Before September 1752, England used the Julian calendar ("Old Style" or <code>O.S.</code>), where the legal year began on March 25. Double dates like <code>1 Feb 1712/13</code> mean February of what we call <strong>1713</strong>; adding 11 days converts to today's Gregorian calendar (<code>N.S.</code>).
-      </div>
-      <div class="primer-box">
-        <strong>How this note was researched:</strong> AI tools (Hermes Agent) helped search digitized archive catalogues, full-text books, and manuscript images under David Drew's direction. Every source is linked and transcribed so human readers and paleographers can independently check our ink readings.
+        <div class="status-tag">3. Open lead</div>
+        <h3>Was he the 1731 pickpocket?</h3>
+        <p>A young Londoner named <em>Valentine Seveer</em> was sentenced to seven years' transportation to America in April 1731. The name rarity and timing fit closely, but identity with Tennessee's Valentine Sevier is not yet proved.</p>
       </div>
     </div>
 
@@ -897,22 +878,22 @@
       <div class="cast-pill">
         <div class="who">The Frontier Governor</div>
         <h3>John Sevier (1745–1815)</h3>
-        <p>Revolutionary War hero at Kings Mountain and Tennessee's first governor. His son Col. George W. Sevier told historian Lyman Draper in 1839 their family came from England.</p>
+        <p>Born in Virginia's Shenandoah Valley. His son Col. George W. Sevier told historian Lyman Draper in 1839 that their family was originally from England.</p>
       </div>
       <div class="cast-pill wax">
-        <div class="who">The Immigrant · Strong Lead / Open</div>
-        <h3>Valentine Sevier Sr. — &amp; 1731 "Valentine Seveer"?</h3>
-        <p>John's father, documented in Virginia by May 1742 (d. 1803, Tennessee). Probably the boy baptized in London in Feb 1712/13 — and <em>possibly</em> the man transported at the Old Bailey in April 1731.</p>
+        <div class="who">The Immigrant Father</div>
+        <h3>Valentine Sevier Sr.</h3>
+        <p>In Virginia by May 1742; died in Tennessee in 1803. Probably born in London in 1713, and possibly the young <em>Valentine Seveer</em> tried at the Old Bailey in 1731.</p>
       </div>
       <div class="cast-pill ochre">
         <div class="who">The Saint in the Legend</div>
         <h3>St. Francis Xavier (1506–1552)</h3>
-        <p>Navarrese Jesuit co-founder born Francisco de Jaso y Azpilicueta at Castle Javier. Early-1900s genealogists linked Seviers to his noble Catholic house — without documentary proof.</p>
+        <p>Navarrese Jesuit co-founder born Francisco de Jaso y Azpilicueta at Castle Javier. Early-1900s writers attached Seviers to his noble Catholic house without documentary proof.</p>
       </div>
       <div class="cast-pill sage">
         <div class="who">The English Namesakes</div>
-        <h3>Robert Syuyer (1474) &amp; Thomas Sevier (1684)</h3>
-        <p>A 1474 Sussex yeoman whose surname means "sieve-maker," and a pre-1685 London gentleman whose Parliamentary records unite five Sevier spellings on one man.</p>
+        <h3>Robert Syuyer &amp; Thomas Sevier</h3>
+        <p>A 1474 Sussex yeoman whose name meant "sieve-maker," and a 1684 London gentleman whose Parliamentary records put five Sevier spellings on one Englishman.</p>
       </div>
     </div>
   </div>
@@ -922,110 +903,107 @@
   <!-- PART I -->
   <section class="chapter" id="myth">
     <div class="prose">
-      <div class="ch-num">Part I · How a Legend Gets Built</div>
+      <div class="ch-num">Part I · Start With the Family Lore</div>
       <h2>In 1839, John Sevier's Own Son Said "England." Twelve Years Later, "Xavier" Appeared in Print.</h2>
       <p class="lead">
-        Before testing medieval Spain or Georgian London, we asked a basic question: <em>what is the earliest written record calling our family "Xavier," and who actually said it?</em>
+        If you grew up hearing anything about the Sevier family's roots, you probably heard some version of this: the family began as Spanish Basque nobles at the Castle of Javier in Navarre (kin to St. Francis Xavier), converted to Protestantism, fled to France and London, changed <em>Xavier</em> to <em>Sevier</em>, and sent two adventurous sons to America.
       </p>
       <p>
-        We checked Gov. John Sevier's surviving daily Journal (1790–1815) — a terse working log that naturally says nothing about ancestry — and John Haywood's 1823 history of Tennessee, which mentions no French or Basque roots. Neither proves silence on its own.
-      </p>
-      <p>
-        What <em>does</em> break the story wide open sits inside the <strong>Draper Manuscripts</strong> at the Wisconsin Historical Society — specifically the 1929 published calendar of Lyman Draper's interviews with Sevier's own descendants:
+        It's a great story, except nobody in John Sevier's own circle seems to have heard it. Neither his surviving daily Journal (1790–1815) nor his friend John Haywood's 1823 history of Tennessee says a word about France, Navarre, or Xavier. Better still, inside the <strong>Draper Manuscripts</strong> at the Wisconsin Historical Society sits an interview with someone who actually grew up at the dinner table: Gov. John Sevier's son, <strong>Col. George W. Sevier</strong>.
       </p>
 
       <div class="quote-box sage">
-        <div class="quote-label">Earliest Family-Sourced Statement · 9 February 1839 (Draper MSS 11DD166–167)</div>
+        <div class="quote-label">Earliest Family Statement · 9 February 1839 (Draper MSS 11DD166–167)</div>
         <p class="quote-text">
-          Col. George W. Sevier (Gov. John Sevier's son) to Lyman C. Draper: "Biographical sketch of Gen. John Sevier. Born in Shenandoah County, Va.; emigrated to Tennessee; <strong>family originally from England</strong>..."
+          Col. George W. Sevier to historian Lyman C. Draper: "Biographical sketch of Gen. John Sevier. Born in Shenandoah County, Va.; emigrated to Tennessee; <strong>family originally from England</strong>..."
         </p>
         <div class="quote-src">
-          <span class="tier-badge print">Printed Calendar</span> <em>Calendar of the Tennessee and King's Mountain Papers of the Draper Collection of Manuscripts</em> (Wisconsin Historical Society, 1929), <code>11DD166–167</code>. Zero mention of France, Huguenots, Navarre, or Xavier. Months later (<code>11DD164–165</code>), George W. Sevier also gave the oral estimate that grandfather Valentine "died 1803 at age of 100" — the later seed of the "born 1702" claim.
+          <span class="tier-badge print">Printed Calendar</span> <em>Calendar of the Tennessee and King's Mountain Papers of the Draper Collection of Manuscripts</em> (Wisconsin Historical Society, 1929), <code>11DD166–167</code>. No mention of France, Huguenots, Navarre, or Xavier. Months later (<code>11DD164–165</code>), George W. Sevier also passed along the family estimate that his grandfather Valentine "died 1803 at age of 100," which later writers turned into a "born 1702" birth date.
         </div>
       </div>
 
       <p>
-        Twelve years later — on <strong>September 4, 1851</strong> — the surname <strong>Xavier</strong> enters the historical record for the very first time we have found. It came not from a Sevier family member, but from Nashville antiquarian <strong>A. W. Putnam</strong>, writing a short biographical sketch for the editor of the Nashville <em>True Whig</em> (Draper MSS <code>11DD175</code>), reprinted six weeks later in Washington's <em>Daily National Intelligencer</em> on <strong>October 18, 1851</strong>:
+        Twelve years later, on <strong>September 4, 1851</strong>, a Nashville writer named <strong>A. W. Putnam</strong> sent a biographical sketch of John Sevier to the Nashville <em>True Whig</em> (Draper MSS <code>11DD175</code>). Six weeks later, Washington's <em>Daily National Intelligencer</em> reprinted it on page 2. That 1851 column is the earliest link between John Sevier and the name <em>Xavier</em> we have found anywhere in print:
       </p>
 
       <div class="quote-box">
-        <div class="quote-label">Earliest Known Print Linkage to "Xavier" · 18 October 1851 (Reprint of A. W. Putnam's 4 Sep 1851 Sketch)</div>
+        <div class="quote-label">First Known "Xavier" Claim in Print · Daily National Intelligencer, 18 October 1851</div>
         <p class="quote-text">
           "Gen. SEVIER descended from an ancient family in France whose name was Xavier; and his own uniform, bold, and unique signature is something like that orthography. His father, Valentine Xavier, <strong>was born in London</strong>, and emigrated to America in the first part of the last century — settled on the Shenandoah, in Virginia, where John Sevier was born about 1740."
         </p>
         <div class="quote-src">
-          <span class="tier-badge ink">Newspaper Scan</span> <em>Daily National Intelligencer</em> (Washington, D.C.), Oct 18, 1851, p. 2 — <a href="https://chroniclingamerica.loc.gov/lccn/sn83026172/1851-10-18/ed-1/seq-2/" target="_blank" rel="noopener">Library of Congress scan</a>. Earliest hit we found across 154 digitized Chronicling America pages (an unverified 1848–49 <em>Daily Crescent</em> OCR snippet mentions a different South Carolina Sevier as Huguenot). Notice Putnam got John Sevier's birth year wrong (<code>1740</code> vs. 1745) and his first wife wrong in the Draper sketch (<code>Miss Hopkins</code> vs. Sarah Hawkins) — yet independently reported Valentine was <strong>born in London</strong>.
+          <span class="tier-badge ink">Newspaper Scan</span> <em>Daily National Intelligencer</em> (Washington, D.C.), Oct 18, 1851, p. 2 (<a href="https://chroniclingamerica.loc.gov/lccn/sn83026172/1851-10-18/ed-1/seq-2/" target="_blank" rel="noopener">Library of Congress scan</a>, earliest match across 154 digitized newspaper pages). Putnam got several basic facts wrong in his sketch (putting John's birth around 1740 instead of 1745, and calling his first wife "Miss Hopkins" instead of Sarah Hawkins), yet he still preserved one grounded detail: Valentine was <strong>born in London</strong>.
         </div>
       </div>
 
       <p>
-        Look closely at how Putnam built his sentence: he asserted the French <em>Xavier</em> story first, then pointed to Gov. John Sevier's dramatic autograph as supporting proof. Whether the flamboyant signature originally sparked the rumor or was recruited to back up an emerging tale, we can't prove for sure. What we <em>can</em> see with our own eyes — across <strong>four institutionally authenticated letters</strong> written by John Sevier between 1798 and 1813 — is why a 19th-century reader might have seen an <code>X</code> where Sevier wrote an <code>S</code>:
+        Look at how Putnam framed his sentence. He stated the French <em>Xavier</em> rumor first, then pointed to John Sevier's flamboyant autograph as backing evidence. Whether Sevier's handwriting originally inspired the tale or simply got drafted to support it, we can't say for sure. What you can see with your own eyes, across four original signed letters John Sevier wrote between 1798 and 1813, is why a 19th-century admirer could easily imagine an "X" hiding in his ink:
       </p>
     </div>
 
     <div class="wide">
       <div class="ink-exhibit wax">
         <div class="ink-head">
-          <div class="ink-title">Exhibit 1 · Four Authenticated Gov. John Sevier Autographs (1798–1813)</div>
+          <div class="ink-title">Exhibit 1 · Four Original Gov. John Sevier Signatures (1798–1813)</div>
           <div class="ink-meta">
             <span class="tier-badge ink">Institutional Scans</span>
             <span>TSLA · Tennessee Historical Society · UT Knoxville</span>
           </div>
         </div>
         <div class="ink-stage">
-          <img src="dossier_assets/strips/strip_signatures_1798_1813.jpg" alt="Four authenticated signatures of Gov. John Sevier from 1798, 1803, 1805, and 1813" data-zoom="Four original Autograph Letters Signed by Gov. John Sevier (1798–1813), including his Oct 3, 1803 duel acceptance to Andrew Jackson and his June 27, 1813 letter from Congress to his son Col. George W. Sevier.">
+          <img src="dossier_assets/strips/strip_signatures_1798_1813.jpg" alt="Four authenticated signatures of Gov. John Sevier from 1798, 1803, 1805, and 1813" data-zoom="Four original Autograph Letters Signed by Gov. John Sevier (1798–1813), including his Oct 3, 1803 duel reply to Andrew Jackson and his June 27, 1813 letter from Congress to his son Col. George W. Sevier.">
         </div>
         <div class="decoder-grid">
           <div class="dec-item">
-            <span class="dec-num">1</span> <span class="dec-raw">Continuous "n"-to-"S" Link</span>
-            <span class="dec-en">Across all 15 years — from his 1798 letter to Andrew Jackson to his 1813 letter to son George — Sevier never lifted his quill between the final <strong>n</strong> of <em>John</em> and the tall, right-leaning capital <strong>S</strong> of <em>Sevier</em>.</span>
+            <span class="dec-num">1</span> <span class="dec-raw">One unbroken sweep</span>
+            <span class="dec-en">Across fifteen years of letters, Sevier almost never lifted his quill between the final <strong>n</strong> of <em>John</em> and the tall, slanting capital <strong>S</strong> of <em>Sevier</em>.</span>
           </div>
           <div class="dec-item">
-            <span class="dec-num wax">2</span> <span class="dec-raw">The Optical Illusion</span>
-            <span class="dec-en">Where the sweeping exit stroke of <em>n</em> crosses the curved spine of his big looped <em>S</em>, a quick glance can read an angular <strong>X</strong> — matching Putnam's 1851 remark that his signature was <em>"something like that orthography."</em></span>
+            <span class="dec-num wax">2</span> <span class="dec-raw">The optical "X"</span>
+            <span class="dec-en">Where the tail of the <em>n</em> cuts diagonally across the curved stem of his big looped <em>S</em>, a quick glance can read an angular <strong>X</strong>, explaining Putnam's remark that his autograph was "something like that orthography."</span>
           </div>
           <div class="dec-item">
-            <span class="dec-num sage">3</span> <span class="dec-raw">Not a Clerk's Hand</span>
-            <span class="dec-en">All four panels come from original signed letters (including his famous Oct 3, 1803 duel reply to Andrew Jackson), avoiding the faded clerical writs and letterbook copies that can mislead handwriting comparisons.</span>
+            <span class="dec-num sage">3</span> <span class="dec-raw">Original letters, not clerks</span>
+            <span class="dec-en">All four signatures come from letters written and signed in Sevier's own hand, including his October 3, 1803 duel acceptance to Andrew Jackson and a late-night 1813 letter from Washington to his son George.</span>
           </div>
         </div>
         <div class="ink-foot">
-          <span>Every signature carries Sevier's distinctive two-part horizontal underline with a central pen mark (<code>//</code> or <code>*</code>).</span>
+          <span>Every signature carries Sevier's trademark twin underline with a pen flourish in the middle.</span>
           <div class="btn-group">
             <button class="fullpage-btn" data-full="dossier_assets/full/full_1803_Sevier_Jackson_Duel.jpg" data-cap="3 October 1803: Gov. John Sevier's original letter to Andrew Jackson ('My friend will agree upon the time and place of rendezvous'). Tennessee Historical Society, T-100, Box S-1 No. 23-S.">View 1803 Duel Letter</button>
             <button class="fullpage-btn" data-full="dossier_assets/full/full_1813_Sevier_to_Son_George.jpg" data-cap="27 June 1813: Rep. John Sevier writing late at night from Washington during the War of 1812 to his son Col. George W. Sevier — the same son who told Draper in 1839 that the family was originally from England. UT Knoxville Special Collections.">View 1813 Letter to Son</button>
-            <button class="fullpage-btn" data-full="dossier_assets/ni_1851_10_18_p2_sevier_crop.jpg" data-cap="18 October 1851 Daily National Intelligencer p. 2 (reprinting A. W. Putnam's 4 Sep 1851 Nashville True Whig sketch). Library of Congress, Chronicling America.">View 1851 Newspaper Crop</button>
+            <button class="fullpage-btn" data-full="dossier_assets/ni_1851_10_18_p2_sevier_crop.jpg" data-cap="18 October 1851 Daily National Intelligencer p. 2 (reprinting A. W. Putnam's 4 Sep 1851 Nashville True Whig sketch). Library of Congress, Chronicling America.">View 1851 Newspaper</button>
           </div>
         </div>
       </div>
 
       <div class="myth-steps four">
         <div class="myth-step sage">
-          <div class="myth-year">1839 · Family Source</div>
-          <h4>Son Says "England"</h4>
-          <p>Col. George W. Sevier tells Draper the family was <strong>originally from England</strong> and that Valentine died in 1803 aged ~100. No France, no Xavier.</p>
+          <div class="myth-year">1839 · Family Memory</div>
+          <h4>Son says "England"</h4>
+          <p>Col. George W. Sevier tells Draper the family came from <strong>England</strong> and that Valentine died in 1803 around age 100. No France, no Xavier.</p>
         </div>
         <div class="myth-step blue">
           <div class="myth-year">1851–1853 · First Print</div>
-          <h4>Putnam &amp; Ramsey Add "Xavier"</h4>
-          <p>A. W. Putnam (Sep 1851) introduces <em>Xavier</em> and cites Sevier's handwriting, while still saying Valentine was <strong>born in London</strong>. Ramsey's 1853 <em>Annals</em> prints it.</p>
+          <h4>Putnam &amp; Ramsey add "Xavier"</h4>
+          <p>Putnam introduces <em>Xavier</em> and cites Sevier's handwriting while still placing Valentine's birth in <strong>London</strong>. Ramsey's 1853 <em>Annals</em> repeats it.</p>
         </div>
         <div class="myth-step">
-          <div class="myth-year">1881 · Romantic Detail</div>
-          <h4>Draper Adds Paris &amp; Baltimore</h4>
-          <p>Lyman Draper's <em>King's Mountain</em> adds a grandfather fleeing Paris and brothers Valentine &amp; William running away to Baltimore around 1740.</p>
+          <div class="myth-year">1881 · Romantic Expansion</div>
+          <h4>Draper adds Paris &amp; Baltimore</h4>
+          <p>Lyman Draper's <em>King's Mountain</em> adds a grandfather fleeing Paris and two brothers, Valentine and William, running away to Baltimore around 1740.</p>
         </div>
         <div class="myth-step">
           <div class="myth-year">1910–1918 · Full Legend</div>
-          <h4>Turner &amp; Armstrong Add Navarre</h4>
-          <p>By 1910–1918, the story gains <strong>Navarre</strong>, kinship to <strong>St. Francis Xavier</strong>, and a retrofitted "1702" birth year (1803 minus "101").</p>
+          <h4>Turner &amp; Armstrong add Navarre</h4>
+          <p>Nearly a century after John Sevier's death, biographers attach <strong>Navarre</strong>, kinship to <strong>St. Francis Xavier</strong>, and a retrofitted "1702" birth year.</p>
         </div>
       </div>
     </div>
 
     <div class="prose">
       <div class="context-note ochre">
-        <strong>Why did 19th-century families embrace this story so warmly?</strong> It wasn't dishonesty — it was the cultural air of the Gilded Age. Around the 200th anniversary of the 1685 Revocation of the Edict of Nantes, aristocratic Huguenot pedigrees became prized badges of heritage across America (the <strong>Huguenot Society of America</strong> formed in <strong>1883</strong>, and the <strong>Huguenot Society of London</strong> in <strong>1885</strong>). A dramatic story of Basque-French nobles fleeing religious persecution felt far grander for Tennessee's founding hero than a London wheelwright's son.
+        <strong>Why Gilded Age families embraced the legend:</strong> As the 200th anniversary of the 1685 Revocation of the Edict of Nantes approached, Huguenot ancestry became a cherished badge of heritage across America. The Huguenot Society of America formed in 1883, followed by the Huguenot Society of London in 1885. For Tennessee's admirers, aristocratic French-Basque exiles sounded far grander for their founding hero than a working-class London family.
       </div>
     </div>
   </section>
@@ -1033,10 +1011,10 @@
   <!-- PART II -->
   <section class="chapter" id="spain">
     <div class="prose">
-      <div class="ch-num">Part II · Checking the Basque Legend</div>
-      <h2>What Spanish &amp; French Archives — and Y-DNA — Actually Show</h2>
+      <div class="ch-num">Part II · Testing the Legend Against Europe &amp; DNA</div>
+      <h2>The Castle That Never Fled — and What Y-DNA Really Shows</h2>
       <p class="lead">
-        Even if the Basque legend grew late, could there still be a real kernel of truth inside it? To give the story a fair hearing, we searched Spanish and French archive catalogues, published Huguenot dictionaries, and the Sevier Y-DNA tree.
+        Even a late-blooming legend can preserve an older family memory, so we tested the Basque story directly against Navarre's archives, French Protestant dictionaries, London Huguenot church registers, and the public Sevier Y-DNA tree.
       </p>
     </div>
 
@@ -1045,20 +1023,20 @@
         <div class="versus-card">
           <img src="dossier_assets/historical/castillo_de_javier.jpg" alt="Castillo de Javier fortress in Navarre, Spain" data-zoom="Castillo de Javier, Navarre, Spain (birthplace of St. Francis Xavier). Wikimedia Commons, CC BY-SA.">
           <div class="versus-body">
-            <div class="versus-tag">What the Legend Claimed</div>
-            <h4>The Lords of Javier Never Appear as Huguenot Exiles</h4>
+            <div class="versus-tag">What Family Lore Pictures · Castillo de Javier, Navarre</div>
+            <h4>A Catholic castle title, not a refugee surname</h4>
             <p>
-              We searched the <strong>Archivo Abierto de Navarra</strong> descriptive catalogue (415,000 archival entries, verified with positive controls for <em>Jaso</em> and <em>Azpilcueta</em>). It shows <strong>zero pre-1750 surname records for <em>Xavier</em></strong> — because <em>de Javier</em> was a territorial lordship style, not a collateral family surname. St. Francis Xavier's family name was <strong>Jaso y Azpilicueta</strong>. In 1625, Spain made the castle the <em>Condado de Javier</em> in unbroken Catholic succession (Garro → Aznárez de Sada → Idiáquez).
+              In the 415,000-record catalogue of the <strong>Archivo Abierto de Navarra</strong> (checked with positive controls for <em>Jaso</em> and <em>Azpilcueta</em>), <strong>Xavier never appears as a family surname before 1750</strong>. St. Francis Xavier's family name was <strong>Jaso y Azpilicueta</strong>; <em>de Javier</em> was a territorial lordship title attached to the castle. In 1625 Philip IV elevated it to the <em>Condado de Javier</em>, which passed peacefully down an unbroken Catholic noble line.
             </p>
           </div>
         </div>
         <div class="versus-card blue">
           <img src="dossier_assets/historical/st_giles_cripplegate.jpg" alt="St. Giles-without-Cripplegate church in London" data-zoom="St. Giles-without-Cripplegate, City of London — where parish indexes record Valentine Sevier's Feb 1712/13 baptism. Wikimedia Commons, CC BY-SA.">
           <div class="versus-body">
-            <div class="versus-tag">What French &amp; Huguenot Indexes Show</div>
-            <h4>No Verified "Xavier" or "Sevier" Huguenot Refugees Found</h4>
+            <div class="versus-tag">Where the Paper Trail Actually Starts · Cripplegate, London</div>
+            <h4>Zero confirmed Huguenot "Xavier" or "Sevier" refugees</h4>
             <p>
-              Across <strong>8.8 million characters</strong> of standard French Protestant biographical dictionaries (<em>La France protestante</em>, Weiss, <em>BSHPF</em>), <strong>FranceArchives</strong>, Pyrénées-Atlantiques (Béarn), Logroño Inquisition texts, and <strong>56 volumes</strong> of Huguenot Society of London registers (1550–1760), we found <strong>zero</strong> confirmed <em>Xavier</em> or <em>Sevier</em> Huguenot exiles. <em>(Note: Spain's PARES and France's Gallica portals blocked automated searches, so this reflects catalogue and printed-dictionary coverage rather than every unindexed manuscript.)</em>
+              Across 56 volumes of <strong>Huguenot Society of London</strong> church registers (1550–1760), standard French Protestant biographical dictionaries (<em>La France protestante</em>, Weiss, <em>BSHPF</em>), FranceArchives, and Béarn departmental catalogues, we found zero verified <em>Xavier</em> or <em>Sevier</em> exiles. Instead, Valentine's earliest indexed English records sit in an ordinary Anglican parish just outside London's old wall: <strong>St. Giles-without-Cripplegate</strong>.
             </p>
           </div>
         </div>
@@ -1066,21 +1044,21 @@
     </div>
 
     <div class="prose">
-      <h3>What About Y-DNA? (Honest Answer: DNA Is Silent)</h3>
+      <h3>What the Y-DNA actually tells us</h3>
       <p>
-        Sevier male descendants who have tested on FamilyTreeDNA belong to a branch of <strong>haplogroup R-DF27</strong> (specifically <code>R-FTC30910</code>). Because R-DF27 is especially common in Spain and the Basque country, online genealogy posts sometimes treat it as genetic proof of Basque ancestry.
+        Male Sevier descendants who have tested with FamilyTreeDNA fall under <strong>haplogroup R-DF27</strong> (specifically branch <code>R-FTC30910</code>). Because R-DF27 peaks in Spain and the Basque country, online genealogy posts often hail it as genetic proof of Basque descent.
       </p>
       <p>
-        It isn't — and it doesn't rule Basque or French ancestry <em>out</em>, either. R-DF27 is a 4,200-year-old Bronze Age Western European lineage carried by millions of men across Iberia, France, Britain, and Ireland. Raw kit counts by country on commercial DNA sites mainly reflect <strong>who buys DNA tests</strong> (heavily skewed toward English-speaking countries), not where a lineage originated. Looking instead at the <strong>closest known Big Y relatives</strong> right above the Sevier branch shows how small and open the genetic sample still is:
+        So far, DNA is silent on the question. R-DF27 is a 4,200-year-old Bronze Age Atlantic lineage carried by millions of men across Iberia, France, Britain, and Ireland. Raw country totals on commercial DNA sites mainly reflect who buys kits, not where a medieval ancestor lived. Looking directly at the closest Big Y matches around our branch shows how open the genetic picture remains:
       </p>
 
       <table class="data-table">
         <thead>
           <tr>
             <th>Y-DNA Branch (FTDNA Haplotree)</th>
-            <th>Big Y / Total Kits</th>
+            <th>Big Y Kits</th>
             <th>Stated Ancestral Countries</th>
-            <th>What It Tells Us</th>
+            <th>Takeaway</th>
           </tr>
         </thead>
         <tbody>
@@ -1088,19 +1066,19 @@
             <td><strong><code>R-FTC30910</code></strong> (Sevier terminal branch)</td>
             <td>2 kits</td>
             <td>1 France · 1 Unknown</td>
-            <td>Far too small (<em>n</em> = 2) to settle origin; the French-labeled kit keeps a non-Basque continental hypothesis politely open until its earliest known ancestor is checked.</td>
+            <td>Two kits can't settle national origin; the French-labeled kit keeps a non-Basque continental hypothesis politely open until its paper trail is checked.</td>
           </tr>
           <tr>
             <td><strong><code>R-FTB98648</code></strong> (immediate parent cluster)</td>
             <td>6 kits</td>
             <td>1 UK · 1 France · 4 Unknown</td>
-            <td>Compatible with an English, French, or broader Western European paternal line.</td>
+            <td>Compatible with an English, French, or broader Western European line.</td>
           </tr>
           <tr>
-            <td><strong><code>R-Z31644</code></strong> (broader ancient clade)</td>
+            <td><strong><code>R-Z31644</code></strong> (ancient parent clade)</td>
             <td>2,000+ kits</td>
-            <td>Broadly British Isles, France &amp; Iberia</td>
-            <td>Zero specific Navarrese or Basque signature. Real genetic proof would require matching a documented English <em>Sivyer/Sevier</em> or French tester.</td>
+            <td>British Isles, France &amp; Iberia</td>
+            <td>No specific Basque or Navarrese signal. A decisive DNA test would match our branch directly to a documented English <em>Sivyer / Sevier</em> or French line.</td>
           </tr>
         </tbody>
       </table>
@@ -1110,77 +1088,76 @@
   <!-- PART III -->
   <section class="chapter" id="english">
     <div class="prose">
-      <div class="ch-num">Part III · A Native English Craft</div>
-      <h2>What "Sevier" Really Meant: An English Sieve-Maker</h2>
+      <div class="ch-num">Part III · Follow the Actual Ink</div>
+      <h2>Sieve-Makers of Old England (1474–1701)</h2>
       <p class="lead">
-        <strong>An important orienting note up front:</strong> this chapter shows that the surname <em>Sevier</em> is authentically native English, centuries older than the 1685 Huguenot flight. It does <em>not</em> yet tell us which English county Valentine's father came from.
+        Once we stopped hunting for hidden Spaniards and opened ordinary English records, the surname <em>Sevier</em> stopped looking mysterious at all. It was a plain English craft name, documented centuries before the 1685 Huguenot exodus.
       </p>
       <p>
-        In Middle English, a <strong>siver</strong>, <strong>syvyer</strong>, or <strong>sevier</strong> was literally a <strong>sieve-maker</strong> — a skilled rural craftsman who wove wooden grain sieves and riddles. The University of Michigan's <em>Middle English Dictionary</em> (<code>MED40591</code>) quotes a 1440 glossary defining <em>"Syvyȝere [siveyer], or maker of syvys: Cribrarius,"</em> and the <em>Concise Oxford Dictionary of Family Names in Britain</em> confirms <strong>Sivyer</strong> and <strong>Seviour / Sevier</strong> as English occupational names from Middle English <em>siv(i)er</em>. As late as April 1738, a Southampton apprenticeship bound a boy to <em>"Samuel Hellard jun., sevier and patternmaker."</em>
+        In Middle English, a <strong>siver</strong>, <strong>syvyer</strong>, or <strong>sevier</strong> was a <strong>sieve-maker</strong>, a skilled country craftsman who wove wooden grain sieves and riddles. The <em>Middle English Dictionary</em> (<code>MED40591</code>) quotes a 1440 glossary defining <em>"Syvyȝere [siveyer], or maker of syvys: Cribrarius,"</em> and the <em>Concise Oxford Dictionary of Family Names in Britain</em> lists <em>Sivyer</em>, <em>Seviour</em>, and <em>Sevier</em> right alongside it as native English occupational surnames. As late as April 1738, a Southampton apprenticeship still bound a boy to <em>"Samuel Hellard jun., sevier and patternmaker."</em>
       </p>
       <p>
-        To see where the surname actually lived across England — without being distorted by which parishes happen to be transcribed online — we checked full-census UK data from the <strong>1881 and 1911 Censuses</strong> (University of Liverpool <em>GBNames / I-CeM</em>). The census reveals <strong>two distinct native English heartlands</strong>:
+        Full UK census returns from <strong>1881 and 1911</strong> (University of Liverpool <em>GBNames</em>) show the name flourishing in two distinct southern English heartlands. Out west in <strong>Somerset and Hampshire</strong>, the exact spelling <em>Sevier</em> (126 people in 1881; 183 in 1911) clustered alongside <em>Seviour</em> and <em>Sivier</em> around Winscombe, Wedmore, Wells, and the New Forest, backed by 161 Somerset parish entries from 1660 to 1760. Meanwhile, across the timbered Weald of <strong>Kent, Surrey, and East Sussex</strong>, the closely related spelling <em>Sivyer</em> (206 people in 1881; 426 in 1911) held the exact hills where our oldest manuscript scan places the family in 1474.
       </p>
-      <ul>
-        <li><strong>The West Country (Somerset &amp; Hampshire):</strong> Exact <strong><code>Sevier</code></strong> (126 bearers in 1881; 183 in 1911), <strong><code>Seviour</code></strong> (128 → 229), and <strong><code>Sivier</code></strong> (115 → 149) clustered heavily in <strong>Somerset</strong> (Winscombe, Wedmore, Wells, Chew Magna — backed by 161 parish entries from 1660–1760) and <strong>Hampshire</strong> (New Forest, Southampton, Christchurch).</li>
-        <li><strong>The Southeast Weald (Sussex, Kent &amp; Surrey):</strong> <strong><code>Sivyer</code></strong> (206 bearers in 1881; 426 in 1911) clustered across Kent, Surrey, and East Sussex — the exact timbered Weald where our oldest manuscript scan places the name in <strong>1474</strong>.</li>
-      </ul>
     </div>
 
     <div class="wide">
       <div class="map-box">
         <div class="map-head">
           <h4>Map 1 · Two Native English Heartlands (1474–1881)</h4>
-          <span>Full 1881 UK Census (GBNames) + Royal Court &amp; Parish Records · Click to Zoom</span>
+          <span>1881 UK Census (GBNames) + Royal Court &amp; Parish Records · Click to zoom</span>
         </div>
         <img class="map-zoom-img" src="dossier_assets/maps/map_southern_england_weald.svg" alt="Map of Southern England showing the Somerset/Hampshire Sevier heartland, the Sussex/Kent Weald Sivyer heartland, London records, and Southampton's 1738 sevier trade term" data-zoom="Map 1: Two distinct native English heartlands confirmed by the 1881 UK Census (Somerset/Hampshire for Sevier/Seviour/Sivier; Sussex/Kent Weald for Sivyer and 1474 Syuyer), alongside London records (1564–1731) and Southampton's 1738 trade term.">
+        <p class="map-cap">
+          Both southern English belts sit roughly 600 miles north of Navarre, with Southampton's 1738 <em>sevier</em> trade record right between them and London fifty miles north of the Weald.
+        </p>
       </div>
 
       <div class="ink-exhibit sage">
         <div class="ink-head">
-          <div class="ink-title">Exhibit 2 · The 1474 Sussex Court Roll — 211 Years Before the 1685 Huguenot Exodus</div>
+          <div class="ink-title">Exhibit 2 · "Robert Syuyer" of Salehurst, East Sussex — Year 1474</div>
           <div class="ink-meta">
             <span class="tier-badge ink">Manuscript Scan</span>
-            <span>Court of Common Pleas, CP 40/874 (1474) · Salehurst, East Sussex</span>
+            <span>Court of Common Pleas, CP 40/874 · 211 Years Before 1685</span>
           </div>
         </div>
         <div class="ink-stage">
           <img src="dossier_assets/strips/strip_1474_salehurst.jpg" alt="1474 English Court of Common Pleas parchment roll showing Saleherst, alias dictus, and Robtus Syuyer" data-zoom="Court of Common Pleas roll CP 40/874, img 0854 (1474, TNA via AALT): Medieval Latin parchment naming 'Robtus Syuyer nup de Saleherst ... yoman alias dictus Robtus Syuyer de parochia de Saleherst' — 211 years before the 1685 Revocation of the Edict of Nantes.">
         </div>
         <div class="trans-line">
-          <strong>Transcription of boxed clause:</strong> <code>Rob[er]tus Syuyer nup[er] de Saleherst ... yoman alias d[ic]tus Rob[er]tus Syuyer de p[ar]ochia de Saleherst</code> ("Robert Syuyer late of Salehurst, yeoman, otherwise called Robert Syuyer of the parish of Salehurst"). <em>Paleographers are welcome to verify our abbreviations via the full parchment button below.</em>
+          <strong>Boxed Latin clause:</strong> <em>Rob[er]tus Syuyer nup[er] de Saleherst ... yoman alias d[ic]tus Rob[er]tus Syuyer de p[ar]ochia de Saleherst</em> ("Robert Syuyer late of Salehurst, yeoman, otherwise called Robert Syuyer of the parish of Salehurst").
         </div>
         <div class="decoder-grid">
           <div class="dec-item">
             <span class="dec-num">1</span> <span class="dec-raw">Saleherst</span>
-            <span class="dec-en">Salehurst, East Sussex — a Weald parish where secondary family trees also point to a 1684 baptism of a <em>John Sevier</em> (original register not yet inspected; link to London unproved).</span>
+            <span class="dec-en">Salehurst, East Sussex, a Weald village where modern family trees also point to a 1684 baptism of a <em>John Sevier</em> (that original parish register still needs to be checked).</span>
           </div>
           <div class="dec-item">
             <span class="dec-num ochre">2</span> <span class="dec-raw">alias d[ic]tus</span>
-            <span class="dec-en">Standard Latin for "otherwise called" — linking two formal descriptions of the same defendant in a £20 debt suit.</span>
+            <span class="dec-en">Standard medieval Latin for "otherwise called," tying together two legal descriptions of the same man in a £20 debt suit.</span>
           </div>
           <div class="dec-item">
             <span class="dec-num wax">3</span> <span class="dec-raw">Rob[er]tus Syuyer</span>
-            <span class="dec-en"><strong>Robert Syuyer</strong> (<em>u</em> and <em>v</em> were interchangeable in 15th-century scripts). This predates not only the 1685 Huguenot flight, but also the earliest 1550s Tudor stranger-church migrations.</span>
+            <span class="dec-en"><strong>Robert Syuyer</strong> (<em>u</em> and <em>v</em> were written interchangeably in 15th-century ink). This predates both the 1685 Huguenot exodus and the earliest 1550s Tudor stranger churches.</span>
           </div>
         </div>
         <div class="ink-foot">
-          <span>A companion King's Bench roll from the same year (<code>KB 27/873</code>) preserves the exact Salehurst variant <em>Sywyer</em>.</span>
+          <span>The Salehurst family wasn't a newly arrived 1685 Huguenot clan: <em>Syuyers</em> had farmed those Sussex hills since the Wars of the Roses (companion roll <code>KB 27/873</code> writes <em>Sywyer</em>).</span>
           <button class="fullpage-btn" data-full="dossier_assets/full/full_1474_CP40_874_Salehurst.jpg" data-cap="Full 1474 parchment roll from TNA CP 40/874 (image 0854, via AALT).">View Full 1474 Parchment</button>
         </div>
       </div>
     </div>
 
     <div class="prose">
-      <h3>Why Five Different Spellings Don't Prove a Foreign Name</h3>
+      <h3>Why five different spellings don't mean a foreign name</h3>
       <p>
-        Before standardized dictionaries, English clerks spelled ordinary English surnames by ear. We can prove that on a single well-documented Londoner — <strong>Thomas Sevier, alias Savier</strong>, a London gentleman who contracted with William Lenthall in <strong>November 1684</strong> (a year <em>before</em> the October 1685 Revocation of the Edict of Nantes) to lease the lucrative Office of Marshal of the King's Bench Prison. Across Parliamentary journals and Chancery suits between 1677 and 1701, clerks spelled that <em>same man's</em> surname five different ways:
+        Before dictionaries standardized English spelling, clerks simply wrote surnames as they sounded. One well-documented Londoner proves the point better than any textbook. In November 1684, almost a full year <em>before</em> France revoked the Edict of Nantes, an English gentleman named <strong>Thomas Sevier</strong> contracted with William Lenthall to lease the lucrative Office of Marshal of the King's Bench Prison. Across Parliamentary journals and Chancery lawsuits from 1677 to 1701, English clerks wrote that single man's surname five different ways:
       </p>
 
       <table class="data-table">
         <thead>
           <tr>
-            <th>Date (O.S.)</th>
+            <th>Date</th>
             <th>Spelling Used</th>
             <th>Record &amp; Direct Link</th>
           </tr>
@@ -1188,41 +1165,41 @@
         <tbody>
           <tr>
             <td><strong>25 Nov 1680</strong></td>
-            <td><code>Thomas Sevier, alias Savier</code></td>
-            <td><a href="https://www.british-history.ac.uk/lords-jrnl/vol13/pp687-689" target="_blank" rel="noopener">House of Lords Journal, Vol. 13, pp. 687–689</a> (<em>Rowe v. Sevier</em>, Writ of Error)</td>
+            <td><em>Thomas Sevier, alias Savier</em></td>
+            <td><a href="https://www.british-history.ac.uk/lords-jrnl/vol13/pp687-689" target="_blank" rel="noopener">House of Lords Journal, Vol. 13, pp. 687–689</a> (<em>Rowe v. Sevier</em>)</td>
           </tr>
           <tr>
             <td><strong>30 Nov 1685</strong></td>
-            <td><code>Thomas Seviar</code></td>
+            <td><em>Thomas Seviar</em></td>
             <td>Chancery Final Decree <code>TNA C 78/1148, no. 6</code> (<em>Sherman v. Holland, Aiskew &amp; Seviar</em>)</td>
           </tr>
           <tr>
             <td><strong>1680s–90s</strong></td>
-            <td><code>Thomas Sevior</code></td>
+            <td><em>Thomas Sevior</em></td>
             <td>Chancery Equity Suits (<code>TNA C 8/286/38</code> &amp; 15+ suits in <code>C 5–C 10</code>)</td>
           </tr>
           <tr>
             <td><strong>3 May 1698</strong></td>
-            <td><code>Thomas Sevear, Gentleman</code></td>
+            <td><em>Thomas Sevear, Gentleman</em></td>
             <td><a href="https://www.british-history.ac.uk/commons-jrnl/vol12/pp250-252" target="_blank" rel="noopener">House of Commons Journal, Vol. 12, pp. 250–252</a> (Marshal of King's Bench petition)</td>
           </tr>
           <tr>
             <td><strong>21 Dec 1698</strong></td>
-            <td><code>Thomas Seviar, Gentleman</code></td>
+            <td><em>Thomas Seviar, Gentleman</em></td>
             <td><a href="https://www.british-history.ac.uk/commons-jrnl/vol12/pp360-364" target="_blank" rel="noopener">House of Commons Journal, Vol. 12, pp. 360–364</a> (Reciting Nov 1684 Lenthall contract)</td>
           </tr>
         </tbody>
       </table>
 
       <p>
-        <strong>Sussex vs. Somerset — what remains open:</strong> While secondary family trees often tie London's John Sevier to a 4 September 1684 baptism in Salehurst, East Sussex, we have not yet inspected that Salehurst register or found a record connecting a Sussex boy to London's St. Giles-without-Cripplegate. Meanwhile, the 1881 census shows the exact spelling <em>Sevier</em> clustered just as strongly in Somerset and Hampshire. Until original London parish or poor-law settlement records name John's home parish, both English heartlands remain plausible candidates.
+        The surname itself is unmistakably English. Which English county Valentine's father came from is a separate puzzle. Online family trees often link London's John Sevier to a September 1684 baptism in Salehurst, East Sussex, yet no primary record ties that Sussex boy to London, and Somerset's <em>Seviers</em> look just as deep on the map. Until original London parish or poor-law settlement papers name John's home parish, both English heartlands stay in play.
       </p>
 
       <details class="drawer">
         <summary>Bonus English Manuscript: 1611 Tower Hill, London ("Johem Sevear alias Seven")</summary>
         <div class="drawer-body">
           <p>
-            A 1611 Court of Common Pleas roll (<code>TNA CP 40/1949, img 2438</code>) records a plea for 40 shillings against <strong><code>Joħem Sevear alias Seven de Towerhille London yoman</code></strong> — placing the exact phonetic spelling <em>Sevear</em> in London 74 years before the 1685 Revocation (though note the clerk's intriguing <em>"alias Seven,"</em> which could indicate a distinct alias or scribal contraction, and note that 1611 falls after London's earlier 1550s stranger-church waves). Click to inspect the strip or full roll:
+            A 1611 Court of Common Pleas roll (<code>TNA CP 40/1949, img 2438</code>) records a 40-shilling plea against <strong><em>Joħem Sevear alias Seven de Towerhille London yoman</em></strong>, putting the exact spelling <em>Sevear</em> inside Jacobean London 74 years before 1685. (The clerk's intriguing <em>"alias Seven"</em> could reflect either a true alias or a scribal slip, and 1611 falls after London's earlier Tudor stranger churches, so it is a neat contextual parallel rather than proof of our direct line.)
           </p>
           <p style="margin-bottom:10px;">
             <img src="dossier_assets/strips/strip_1611_towerhill.jpg" alt="1611 Tower Hill London court roll reading Johem Sevear alias Seven" style="border:1px solid var(--rule); cursor:zoom-in;" data-zoom="Court of Common Pleas CP 40/1949 (1611, TNA via AALT): 'Johem Sevear alias Seven de Towerhille London yoman'.">
@@ -1236,118 +1213,119 @@
   <!-- PART IV -->
   <section class="chapter" id="london">
     <div class="prose">
-      <div class="ch-num">Part IV · The Georgian London Trail</div>
-      <h2>London (1709–1731): Cripplegate, Wood's Close &amp; the Old Bailey</h2>
+      <div class="ch-num">Part IV · The Plot Twist in London</div>
+      <h2>St. David's Day, 1731: A Walk to the Old Bailey</h2>
       <p class="lead">
-        Now our story narrows to a tight patch of Georgian London — where parish indexes, Clerkenwell burial registers, and a famous 1731 courtroom transcript collide.
+        Now the story narrows from centuries of surname history down to one young man in Georgian London, and the biggest surprise of the whole investigation.
       </p>
       <p>
-        Indexes to the parish registers of <strong>St. Giles-without-Cripplegate</strong> (just outside the old City wall) record a London wheelwright named <strong>John Sevier</strong> (or <em>Severer</em>) and his wife <strong>Mary</strong> baptizing daughter <strong>Mary Seveer</strong> in June 1710 and son <strong>Valentine</strong> on <strong>February 1, 1712/13 O.S.</strong> (February 12, 1713 on today's calendar). <em>One honest wrinkle awaiting the original London scan:</em> a 1709 baptism at the exact same parish names a father <em>John Sevear, Gardener</em> — we don't yet know whether the wheelwright and gardener were one man changing trades or two different Johns in Cripplegate.
+        Parish indexes for <strong>St. Giles-without-Cripplegate</strong>, just north of London's old City wall, record a wheelwright named <strong>John Sevier</strong> (also indexed <em>Severer</em>) and his wife <strong>Mary</strong> baptizing daughter <strong>Mary Seveer</strong> in June 1710 and son <strong>Valentine</strong> on <strong>February 1, 1712/13</strong>. (Before 1752, England's legal year began on March 25, so February 1712/13 means <strong>February 1713</strong> by our calendar.) A 1709 Cripplegate baptism also names a father <em>John Sevear, Gardener</em>; only checking the original London register pages will tell us whether the gardener and wheelwright were the same man switching trades or two different Johns.
       </p>
       <p>
-        Just over a mile northwest across the parish boundary — in <strong>Wood's Close, St. James Clerkenwell</strong> — printed Harleian Society registers show a closely linked cluster of working-class <em>Sevier / Seveer / Sovier / Sovere</em> households between 1715 and 1721. Because printed registers record bare names without ages or relationships, untangling them requires care:
+        Just across the parish line in <strong>Wood's Close, Clerkenwell</strong>, printed registers for St. James's church sketch a rough decade for a closely connected cluster of working-class <em>Sevier / Seveer / Sovier / Sovere</em> households. On January 25, 1715/16, John and Mary Sevier baptized a baby daughter <strong>Susanna</strong>; nine days later a Susanna Soviere of Wood's Close was buried. Four years later, on December 11, 1719, John and Mary Sovier baptized a second <strong>Susannah</strong>, who was buried three days later.
       </p>
-      <ul>
-        <li><strong>Two infant daughters lost within days of baptism:</strong> <em>John &amp; Mary Sevier</em> baptized <strong>Susanna</strong> on <strong>25 Jan 1715/16 O.S.</strong> (a <em>Susanna Soviere</em> of Wood's Close was buried nine days later on 3 Feb 1715/16); then <em>John &amp; Mary Sovier</em> baptized a second <strong>Susannah</strong> on <strong>11 Dec 1719 O.S.</strong> (a <em>Susannah Soveare</em> of Wood's Close was buried three days later on 14 Dec 1719).</li>
-        <li><strong>Two Wood's Close John burials — 1718 vs. 1721:</strong> A <strong><code>John Seveer</code> of Wood's Close</strong> was buried on <strong>20 June 1718 O.S.</strong> (formatted like an adult burial, with no "son of" child marker) — <em>but</em> because <em>John &amp; Mary Sovier</em> baptized baby Susannah <strong>18 months later</strong> in December 1719, the June 1718 burial cannot be her father unless she was posthumous and baptized ~8–9 months late (implausible). A second Wood's Close burial — <strong><code>John Sovere</code></strong> (which OCR misread as <em>"Severe"</em>) — followed on <strong>9 June 1721 O.S.</strong>, alongside a neighboring Wood's Close couple, <em>Jephthan &amp; Ann Sovier</em>.</li>
-      </ul>
       <p>
-        Ten years later — on <strong>March 1, 1730/31 O.S.</strong> (St. David's Day) — just <strong>0.67 miles</strong> on foot from St. Giles-without-Cripplegate, a young man bearing that exact uncommon name was arrested in a crowd watching the Welsh Society pass by, and stood trial at the <strong>Old Bailey</strong>:
+        Two adult men named John were buried from Wood's Close during those same years: <strong>John Seveer</strong> on June 20, 1718 (which cannot easily be baby Susannah's father if she was born late in 1719), and <strong>John Sovere</strong> (misread by OCR as "Severe") on June 9, 1721, alongside a neighboring Wood's Close couple, Jephthan and Ann Sovier. Whether Valentine lost his father in 1721 or grew up inside an extended Wood's Close household, life on London's northern fringe was fragile.
+      </p>
+      <p>
+        Then came <strong>March 1, 1730/31</strong>, St. David's Day. Crowds packed the street outside St. Michael's Cornhill, a brisk two-thirds-of-a-mile walk south from Cripplegate, to watch the Welsh Society parade pass by. Six weeks later, a young man bearing that exact uncommon name stood in the dock at the <strong>Old Bailey</strong>:
       </p>
     </div>
 
     <div class="wide">
       <div class="map-box">
         <div class="map-head">
-          <h4>Map 3 · Georgian London (1710–1731) — Actual Walking Distances &amp; Evidence Tiers</h4>
-          <span>Click / Tap to Zoom Full-Screen on Mobile · Solid = Verbatim 1731 Text · Dashed = Indexed / Inferred</span>
+          <h4>Map 3 · Georgian London (1710–1731) — Real Walking Distances</h4>
+          <span>Click or tap to zoom · Solid boxes = 1731 court transcript · Dashed = parish indexes</span>
         </div>
-        <img class="map-zoom-img" src="dossier_assets/maps/map_london_1731.svg" alt="Map of Georgian London showing Wood's Close Clerkenwell, St Giles Cripplegate, St Michael's Cornhill, and Old Bailey with exact pedestrian distances and confidence tiers" data-zoom="Map 3: Exact pedestrian distances (OpenStreetMap foot routing) connecting Wood's Close Clerkenwell, St. Giles-without-Cripplegate (0.67 mi walk to St. Michael's Cornhill), and the Old Bailey/Newgate (0.82 mi walk from Cornhill). Solid borders mark verbatim 1731 Old Bailey transcripts; dashed borders mark parish indexes and inferred links awaiting original LMA scans.">
+        <img class="map-zoom-img" src="dossier_assets/maps/map_london_1731.svg" alt="Map of Georgian London showing Wood's Close Clerkenwell, St Giles Cripplegate, St Michael's Cornhill, and Old Bailey with exact pedestrian distances and confidence tiers" data-zoom="Map 3: Exact pedestrian distances (OpenStreetMap foot routing) connecting Wood's Close Clerkenwell, St. Giles-without-Cripplegate (0.67 mi walk to St. Michael's Cornhill), and the Old Bailey/Newgate (0.82 mi walk from Cornhill). Solid borders mark verbatim 1731 Old Bailey transcripts; dashed borders mark parish indexes awaiting original London scans.">
       </div>
     </div>
 
     <div class="prose">
       <div class="quote-box">
-        <div class="quote-label">Old Bailey Sessions Proceedings · 28 April – 3 May 1731 O.S. (Trial t17310428-16)</div>
+        <div class="quote-label">Old Bailey Courtroom Transcript · Trial t17310428-16 (28 April – 3 May 1731 O.S.)</div>
         <p class="quote-text">
-          "Valentine Seveer, of St. Michael's Cornhill, was indicted for privately taking the Money of Thomas Pritchard, from the Person of Elizabeth Pritchard, the first of March last." … [Elizabeth testified that] "she was standing to see the Welsh-Society pass by, the Prisoner stood before her, with his Hands behind him, that he being well dress'd like a Merchants Clerk, she had no suspicion of him; that she felt something at her Pocket, and looking down, saw him draw his Hand from her Pocket, and her Pocket cut, and her Money dropping out." … Verdict: "guilty to the Value of 10 d." … Sentence: "[Transportation. See summary.]"
+          "<strong>Valentine Seveer</strong>, of St. Michael's Cornhill, was indicted for privately taking the Money of Thomas Pritchard, from the Person of Elizabeth Pritchard, the first of March last.<br><br>
+          The Prosecutor depos'd, That as she was standing to see the Welsh-Society pass by, the Prisoner stood before her, with his Hands behind him, that he being <strong>well dress'd like a Merchants Clerk</strong>, she did not suspect him, till perceiving her Apron move, she clapped her Hand to her Pocket Apron and found it had been cut, and her Money gone; upon which she crying out, the Prisoner ran away, but was pursu'd and taken, but flung away the Money in the crowd. This was confirm'd by other Evidence, and the Fact being plainly prov'd, the Jury found him <strong>guilty to the Value of 10 d.</strong><br><br>
+          [Transportation. See summary.]"
         </p>
         <div class="quote-src">
-          <span class="tier-badge print">Verbatim XML Edition</span> <a href="https://www.oldbaileyonline.org/record/t17310428-16" target="_blank" rel="noopener">Old Bailey Proceedings Online, t17310428-16</a> (Sheffield Univ. XML 7.2, DOI <code>10.15131/shef.data.4775434.v2</code>). In the same session's judgment summary (<code>s17310428-1</code>), the clerk spelled him <strong><code>Valentia Seaver</code></strong> under "Transportation 44."
+          <span class="tier-badge print">Verbatim XML Edition</span> <a href="https://www.oldbaileyonline.org/record/t17310428-16" target="_blank" rel="noopener">Old Bailey Proceedings Online, t17310428-16</a> (Sheffield Univ. XML 7.2, DOI <code>10.15131/shef.data.4775434.v2</code>). The end-of-session judgment list (<code>s17310428-1</code>) spells him <em>Valentia Seaver</em> among 44 prisoners sentenced to transportation.
         </div>
       </div>
 
       <p>
-        Look closely at the jury's valuation: <strong>10 pence (<code>10 d.</code>)</strong>. In 18th-century England, that tiny number wasn't accounting — it was an act of courtroom mercy:
+        Notice the jury's odd-looking valuation: <strong>10 pence</strong>. That number had nothing to do with how much coin Elizabeth Pritchard lost. It was an act of courtroom mercy:
       </p>
 
       <div class="verdict-scale">
         <div class="v-card gallows">
           <div class="v-num">12 pence (1 shilling)</div>
-          <h4>The Gallows Line</h4>
-          <p>Under Elizabethan statute, privately picking a pocket of 12 pence or more was a <strong>capital felony without benefit of clergy</strong> — punishable by hanging at Tyburn.</p>
+          <h4>The gallows at Tyburn</h4>
+          <p>Under English statute, privately picking a pocket of a shilling or more was a capital felony without benefit of clergy, punishable by hanging.</p>
         </div>
         <div class="v-card ship">
-          <div class="v-num">10 pence (Partial Verdict)</div>
-          <h4>Spared the Rope → 7 Years in America</h4>
-          <p>By deliberately valuing the stolen coin at 10d, the jury spared his life. Under the <strong>Transportation Act of 1717</strong> (<code>4 Geo. I c. 11</code>), judges had discretion (<em>"if they think fit"</em>) to sentence petty thieves to <strong>7 years of penal transportation</strong> to Virginia or Maryland instead of whipping or branding — by 1731, the court's usual choice.</p>
+          <div class="v-num">10 pence (partial verdict)</div>
+          <h4>Spared the rope, sent to America</h4>
+          <p>By deliberately valuing the theft at 10d, the jury saved his life. Under the Transportation Act of 1717 (<code>4 Geo. I c. 11</code>), judges had discretion to send petty thieves to Virginia or Maryland for <strong>seven years of indentured labor</strong> instead of whipping or branding, and by 1731 transportation was the court's usual choice.</p>
         </div>
       </div>
 
       <div class="context-note sage">
-        <strong>Putting colonial transportation in perspective:</strong> To modern ears, a "convict ancestor" can sound like a dark family secret. In reality, it was one of colonial America's major streams of working-class migration. Historian A. Roger Ekirch's landmark study (<em>William and Mary Quarterly</em>, 1985) estimates that <strong>more than 50,000</strong> British and Irish men and women were transported to the American colonies between 1718 and 1775 — mostly young, non-violent property offenders from hard urban times who served out their term, married, farmed, and built ordinary American lives.
+        <strong>A word of perspective on colonial transportation:</strong> To modern ears, a "convict ancestor" can sound grim. In the 1700s, penal transportation was simply one of colonial America's major working-class migration streams. Historian A. Roger Ekirch estimates that <strong>more than 50,000</strong> British and Irish convicts were shipped to the American colonies between 1718 and 1775, most of them young, non-violent property offenders who served out their time, married, farmed, and disappeared into ordinary frontier life.
       </div>
 
       <p>
-        And what about the indictment calling him <em>"of St. Michael's Cornhill"</em>? We swept all 208 years of St. Michael's printed parish registers (1546–1754) and all 556 households in its 1695 City census: <strong>none named Sevier</strong> (and no Thomas or Elizabeth Pritchard) appear in those surviving records. Cornhill was simply the felony's legal venue — not a separate Cornhill Sevier clan.
+        One detail worried us at first: the indictment calls him "of St. Michael's Cornhill." We swept all 208 years of St. Michael's printed parish registers (1546–1754) and all 556 households in its 1695 City census, looking for a separate Cornhill Sevier family. None lived there, nor did Thomas or Elizabeth Pritchard. Cornhill was simply where the parade crowd stood when the pocket was cut.
       </p>
 
-      <h3>Could There Have Been Another "Valentine Sevier" in London?</h3>
+      <h3>Could there have been another "Valentine Sevier" in London?</h3>
       <p>
-        Being the only <em>Valentine Seveer</em> in an Old Bailey database only proves rarity inside criminal court. To test whether London had law-abiding namesakes — or whether English Sevier clans routinely reused the name <em>Valentine</em> — we swept over <strong>1.2 million non-criminal London and English records</strong> plus <strong>66.4 million</strong> FreeREG Anglican parish entries (full breakdown in the Receipts appendix):
+        Being the only <em>Valentine Seveer</em> in the Old Bailey only proves he was unique inside a felony court. What if London was quietly full of law-abiding men named Valentine Sevier, or what if English Seviers recycled the name Valentine among cousins? To test that, we swept more than <strong>1.2 million non-criminal London and English records</strong> (tax rolls, the 1695 City census, wills, civil lawsuits, marriage licences, directories, and <em>The London Gazette</em>) plus <strong>66.4 million</strong> transcribed Anglican parish entries:
       </p>
 
       <div class="myth-steps">
         <div class="myth-step">
           <div class="myth-year">~1 in 3,300 · Given Name</div>
-          <h4>"Valentine" Was Uncommon</h4>
+          <h4>"Valentine" was uncommon</h4>
           <p>In both the 1695 City of London census (~59,000 residents) and the 1662–74 Hearth Tax (394,000 households), <em>Valentine</em> appeared at roughly <strong>0.03%</strong>.</p>
         </div>
         <div class="myth-step">
           <div class="myth-year">~1 in 20,000 · Surname</div>
-          <h4>"Sevier" Was Rarer Still</h4>
-          <p>Across 721,000+ English wills and civil equity suits (1660–1760), all verified <em>Sevier</em> spellings combined appeared just <strong>37 times</strong> — and <strong>0</strong> times in the 1695 City census or <em>London Gazette</em>.</p>
+          <h4>"Sevier" was rarer still</h4>
+          <p>Across 721,000 English wills and civil equity suits (1660–1760), all verified <em>Sevier</em> spellings combined appeared just <strong>37 times</strong>, and zero times in the 1695 City census or <em>London Gazette</em>.</p>
         </div>
         <div class="myth-step sage">
-          <div class="myth-year">0 / 234 · No Cousin Cluster</div>
-          <h4>Zero Rival Valentines Found</h4>
-          <p>Out of <strong>234</strong> documented English Seviers in FreeREG, TNA, and printed London registers (note: Cripplegate itself isn't in FreeREG), <strong>zero</strong> were named Valentine — English Seviers overwhelmingly named sons <em>John, Thomas, James, and William</em>. And zero rival Valentine Seviers appear in post-1731 London marriage, obituary, directory, or insolvency records.</p>
+          <div class="myth-year">0 of 234 · No Cousin Cluster</div>
+          <h4>No rival Valentines found</h4>
+          <p>Out of <strong>234</strong> documented English Seviers in FreeREG, TNA, and printed London registers (Cripplegate itself isn't in FreeREG), <strong>zero</strong> were named Valentine. English Seviers favored John, Thomas, James, and William, and no rival Valentine Sevier turns up marrying, voting, or dying in London after 1731.</p>
         </div>
       </div>
 
       <p>
-        <strong>So is the 1731 pickpocket Gov. John Sevier's father?</strong> Let's separate clues that actively point toward him from facts that merely don't rule him out — and put the remaining gaps right alongside them:
+        <strong>Does all of that prove the 1731 pickpocket was Gov. John Sevier's father?</strong> Not yet. Before deciding where you land, click through the strongest clues, the four missing links, and the ships that sailed for Virginia that autumn:
       </p>
 
       <div class="tab-bar" role="tablist">
-        <button class="tab-btn active" data-tab="pro">Case FOR Identity (Discriminating vs. Consistent)</button>
+        <button class="tab-btn active" data-tab="pro">The Case For Identity</button>
         <button class="tab-btn" data-tab="contra">Why It's Still Unproved (4 Gaps)</button>
-        <button class="tab-btn" data-tab="ships">The 1731 Ships &amp; Sworn Chancery Ledger</button>
+        <button class="tab-btn" data-tab="ships">The 1731 Convict Ships</button>
       </div>
 
       <div class="tab-panel active" id="tab-pro">
         <div class="tab-card">
-          <div class="tab-subhead">What Actively Points Toward Him</div>
+          <div class="tab-subhead">The Strongest Clues</div>
           <ol>
-            <li><strong>Population-wide rarity with no rival namesake:</strong> Across 1.2M+ non-criminal records and 66.4M FreeREG parish entries (1660–1760), we found <strong>zero</strong> rival <em>Valentine Seviers</em> anywhere in England — and <strong>0 of 234</strong> other English Seviers bore the given name <em>Valentine</em>, ruling out a common clan name.</li>
-            <li><strong>Independent 1851 testimony of a London birth:</strong> Even A. W. Putnam's 1851 sketch — while wrong on <em>Xavier</em> — independently stated that Valentine <strong>"was born in London"</strong> and emigrated early in the 18th century.</li>
-            <li><strong>Zero post-1731 London trace:</strong> No <em>Valentine Sevier</em> appears marrying, voting, going insolvent, or dying in London across 78M+ characters of London registers/obituaries and 28,000 <em>London Gazette</em> notices.</li>
+            <li><strong>Genuine rarity with no rival namesake:</strong> Across 1.2M+ non-criminal records and 66.4M FreeREG parish entries (1660–1760), zero other <em>Valentine Seviers</em> appear anywhere in England, and 0 of 234 other English Seviers bore the name Valentine.</li>
+            <li><strong>An independent 1851 report of a London birth:</strong> Even A. W. Putnam's 1851 sketch, wrong as it was on <em>Xavier</em>, independently stated that Valentine "was born in London" and emigrated in the first half of the 1700s.</li>
+            <li><strong>He vanishes from London after 1731:</strong> Across 78 million characters of London registers and obituaries plus 28,000 <em>London Gazette</em> notices, no Valentine Sevier ever surfaces in London after that spring.</li>
           </ol>
-          <div class="tab-subhead neutral">What Doesn't Rule Him Out (Consistent, Not Standalone Proof)</div>
+          <div class="tab-subhead neutral">Details That Fit (Though They Don't Prove Identity Alone)</div>
           <ol start="4">
-            <li><strong>Timeline compatibility:</strong> Shipped in autumn 1731 → a 7-year servitude expires around <strong>1738–1739</strong> → Virginia's Valentine surfaces in Orange County by <strong>May 1742</strong>. (If baptized Feb 1712/13, he was about 18 in March 1731 — though the trial text itself states no age.)</li>
-            <li><strong>Neighborhood &amp; literacy fit:</strong> St. Giles-without-Cripplegate is a <strong>0.67-mile walk</strong> from St. Michael's Cornhill (where no Seviers appear in the registers), and Virginia's Valentine proved <strong>literate</strong> in 1754 (signing by autograph, not an <code>X</code> mark) — compatible with a boy "well dress'd like a Merchant's Clerk."</li>
-            <li><strong>Recurring phonetic spelling:</strong> The phonetic spelling <code>Seveer</code> appears in indexed Cripplegate (1710), Clerkenwell (1718), Old Bailey (1731), and a modern transcription of the 1789 Washington Co., TN Tax List (<code>Valentine Seveer Sener &amp; Juner</code>) — though as Part III shows, phonetic spelling alone is suggestive rather than a fingerprint.</li>
+            <li><strong>The 7-year calendar:</strong> Shipped in late 1731, a seven-year servitude ends around 1738–1739, and Virginia's Valentine appears in Orange County by May 1742. (A February 1713 baptism makes him 18 in March 1731, though the trial prints no age.)</li>
+            <li><strong>Geography and literacy:</strong> St. Giles-without-Cripplegate is a 0.67-mile walk from Cornhill, and Virginia's Valentine proved literate in 1754, signing a Virginia bond by hand rather than with a mark, which fits a youth "well dress'd like a Merchant's Clerk."</li>
+            <li><strong>Recurring phonetic spelling:</strong> The spelling <em>Seveer</em> appears in Cripplegate (1710), Clerkenwell (1718), the Old Bailey (1731), and a modern transcription of the 1789 Washington County, Tennessee tax list (<em>Valentine Seveer Sener &amp; Juner</em>).</li>
           </ol>
         </div>
       </div>
@@ -1355,25 +1333,25 @@
       <div class="tab-panel" id="tab-contra">
         <div class="tab-card">
           <ol>
-            <li><strong>No biographical lock in the trial text:</strong> The 1731 Old Bailey transcript never prints the prisoner's age, parents, birthplace, or occupation — and never mentions a brother William.</li>
-            <li><strong>Embarkation is still unverified:</strong> We have not yet read the unpublished 109-name London Treasury payment warrant at TNA Kew (<code>T 53/36, pp. 138–139</code>) to confirm he actually boarded a ship rather than dying in Newgate or receiving a pardon.</li>
-            <li><strong>No Virginia landing bridge yet:</strong> Even proving a <em>Valentine Seveer</em> sailed to Virginia in 1731 does not automatically prove he is the exact man who appeared in Orange County in 1742 (especially since Virginia's 1742 oath mentions "Great Britain &amp; Ireland" without specifying London).</li>
-            <li><strong>Conflicting late-19th-century family lore &amp; age estimate:</strong> Draper's 1881 book claims Valentine and brother William ran away to Baltimore c. 1740, and Col. George W. Sevier estimated in 1839 that Valentine died in 1803 aged ~100 (whereas a Feb 1712/13 baptism puts him at ~90).</li>
+            <li><strong>No personal details in the trial:</strong> The 1731 Old Bailey transcript never gives the prisoner's age, parents, birthplace, or trade, and never mentions a brother William.</li>
+            <li><strong>Embarkation isn't confirmed yet:</strong> We haven't read the unpublished 109-name London Treasury payment warrant at Kew (<code>T 53/36, pp. 138–139</code>) to confirm he actually boarded a ship rather than dying in Newgate or receiving a pardon.</li>
+            <li><strong>The missing Virginia landing bridge:</strong> Even confirming that <em>Valentine Seveer</em> sailed to Virginia in 1731 wouldn't by itself prove he is the exact man who stepped into Orange County Court in May 1742.</li>
+            <li><strong>Conflicting later family stories:</strong> Draper's 1881 book says Valentine and brother William ran away to Baltimore around 1740, and Col. George W. Sevier estimated in 1839 that Valentine died in 1803 near age 100 (whereas a 1713 baptism puts him at 90).</li>
           </ol>
-          <p style="margin:12px 0 0; font-size:14.5px;"><strong>Honest bottom line:</strong> A strong, compelling historical lead — <em>not yet an established fact</em>. (Public WikiTree discussions by Douglas Moore and April Payne flagged this trial in June 2024; we credit their work and make no "first discovery" claim.)</p>
+          <p style="margin:12px 0 0; font-size:14.8px;"><strong>Where that leaves us:</strong> A compelling, well-grounded historical lead, not yet a proved fact. (Public WikiTree researchers Douglas Moore and April Payne flagged this trial in June 2024; we credit their work and make no "first discovery" claim.)</p>
         </div>
       </div>
 
       <div class="tab-panel" id="tab-ships">
         <div class="tab-card">
-          <p style="margin:0 0 10px;">
-            Royal convict contractor <strong>Jonathan Forward</strong> held the Treasury monopoly shipping London felons to Virginia and Maryland. Two shipments follow the April–May 1731 Old Bailey session — and a new Chancery discovery directly confirms their Virginia trade:
+          <p style="margin:0 0 11px;">
+            Royal convict contractor <strong>Jonathan Forward</strong> held the Treasury contract shipping London prisoners to Virginia and Maryland. Two voyages follow the April–May 1731 sessions, and a sworn Chancery ledger we found confirms their Virginia trade:
           </p>
           <ul>
-            <li><strong>Primary candidate — Ship <em>Smith</em> (Capt. William Loney), Oct 1731 warrant:</strong> Treasury warrant dated <strong>12 Oct 1731 O.S.</strong> (<code>T 53/36, pp. 138–139</code>, £545 for <strong>109 felons</strong>). Secondary ship indexes key this warrant to the <em>Smith</em>. Even better, we located Capt. Loney's sworn 1742 Chancery accounting ledger (<strong><code>TNA C 11/1851/26</code>, <em>Forward v. Loney</em></strong>), which explicitly logs <strong><code>1731: By Fellons in the Smith — 115,263 lbs tobacco + £4 VA + £15 Sterling</code></strong>, trading along Virginia's <strong>Rappahannock River (Lancaster Court)</strong>!</li>
-            <li><strong>Backup candidate — Ship <em>Forward</em> (Capt. George Buckeridge), Jan 1731/32 warrant:</strong> Warrant dated <strong>17 Jan 1731/32 O.S.</strong> (<code>T 53/36, pp. 211–213</code>, £460 for <strong>92 Newgate &amp; county felons</strong>; also cited in Loney's 1732 Chancery schedule as <em>"By Do in Burkeridge"</em>).</li>
+            <li><strong>Primary candidate — Ship <em>Smith</em> (Capt. William Loney), Oct 1731 warrant:</strong> Treasury warrant dated October 12, 1731 (<code>T 53/36, pp. 138–139</code>), paying £545 for 109 felons. Secondary ship indexes link this warrant to the <em>Smith</em>, and Capt. Loney's sworn 1742 Chancery accounting ledger (<strong><code>TNA C 11/1851/26</code>, <em>Forward v. Loney</em></strong>) explicitly logs <em>"1731: By Fellons in the Smith — 115,263 lbs tobacco + £4 VA + £15 Sterling,"</em> trading along Virginia's <strong>Rappahannock River</strong> (Lancaster Court).</li>
+            <li><strong>Backup candidate — Ship <em>Forward</em> (Capt. George Buckeridge), Jan 1732 warrant:</strong> Warrant dated January 17, 1731/32 (<code>T 53/36, pp. 211–213</code>), paying £460 for 92 Newgate and county felons (logged in Loney's same Chancery account as <em>"By Do in Burkeridge"</em>).</li>
           </ul>
-          <p style="margin:10px 0 0; font-size:14px; color:var(--ink-3);"><em>Note:</em> We also swept 215 digitized issues of <em>The Virginia Gazette</em> (1736–39 &amp; 1745–46 on Internet Archive; 1740–44 unavailable) — finding Jonathan Forward's 1739 resignation notice and Capt. William Loney's ship <em>Frederick</em>, with zero runaway ads for Valentine Sevier or Margaret Gibson.</p>
+          <p style="margin:11px 0 0; font-size:14.2px; color:var(--ink-3);">We also swept 215 digitized issues of <em>The Virginia Gazette</em> (1736–39 and 1745–46), turning up Jonathan Forward's 1739 resignation notice and Capt. Loney's ship <em>Frederick</em>, with no runaway ads for Valentine Sevier or Margaret Gibson.</p>
         </div>
       </div>
     </div>
@@ -1383,39 +1361,47 @@
   <section class="chapter" id="virginia">
     <div class="prose">
       <div class="ch-num">Part V · On Solid American Ground</div>
-      <h2>Virginia &amp; Tennessee (1742–1803): Land Grants, Literacy &amp; the Frontier</h2>
+      <h2>Virginia and the Road to Tennessee (1742–1803)</h2>
       <p class="lead">
-        Whatever brought Valentine Sevier across the Atlantic, by May 1742 he steps onto firm, verifiable American ground — and builds a remarkable life in Virginia's Shenandoah Valley.
+        However Valentine Sevier crossed the Atlantic, by May 1742 he steps onto firm, unmistakable American ground, turning frontier grit into nearly a thousand acres of Shenandoah Valley land.
       </p>
-      <p>
-        In W. W. Scott's 1907 index to Orange County importation proofs (Appendix A, spanning 292 entries from 1735 to 1757), <strong>Valentine Sevier and Margaret Gibson are the only two entries for the entire year 1742</strong> — recorded in Order Book 3 on <strong>May 28, 1742 O.S.</strong> Secondary transcriptions say Valentine proved he had been <em>"immediately imported from Great Britain &amp; Ireland"</em> to claim land rights, and also proved the right of Margaret Gibson (<em>"ye woman"</em>).
-      </p>
-      <div class="context-note">
-        <strong>An important legal check on 1742:</strong> Online summaries often misread May 1742 as Valentine's arrival year (Scott himself warns it is only the year proof was <em>recorded</em>). Just as important: under Virginia headright law, the 50-acre right normally belonged to <strong>whoever paid the passage</strong>, not to an imported servant or convict — while importers could claim headrights for convicts they shipped. Because Scott prints only a name-and-year index (not verbatim court orders), reading the original <strong>Orange County Order Book 3, p. 159</strong> verbatim is essential before treating the 1742 oath as proof either for or against convict arrival.
+
+      <div class="quote-box blue">
+        <div class="quote-label">Orange County, Virginia Court Order Book 3, p. 159 · 28 May 1742 O.S.</div>
+        <p class="quote-text">
+          "Valentine Sevier &amp; Margaret Gibson came into Court and made oath that <strong>they were immediately imported from Great Brittain &amp; Ireland</strong> and that this is the first time of proving their importation in order to obtain right to land <strong>ye woman in open Court assigned over her right to sd. Valentine Siveier</strong> which is ordered to be certified."
+        </p>
+        <div class="quote-src">
+          <span class="tier-badge print">Printed Transcription</span> Quoted via J. H. Harrison, <em>Settlers by the Long Grey Trail</em> (1935), p. 165; also indexed as the sole two entries for 1742 in W. W. Scott's 1907 <em>History of Orange County</em> (Appendix A). The original Order Book 3 microfilm still needs to be checked directly.
+        </div>
       </div>
+
       <p>
-        From 1742 forward, the paper trail is crystal clear:
+        Online summaries often mistake May 1742 for the year Valentine stepped off the boat, though Virginia settlers routinely waited seven to ten years before swearing an importation proof (Scott warns readers of this in his 1907 book). And because Virginia headright law normally awarded the 50-acre claim to whoever paid the passage, not to an imported convict or servant, we still need to read the original Order Book 3 microfilm verbatim before leaning on the 1742 wording either way.
       </p>
-      <ul>
-        <li><strong>Augusta County Militia (1742):</strong> Listed as <code>Volante Severe</code> in Capt. John McDowell's company (identified as Gov. John Sevier's father by historian Joseph Waddell).</li>
-        <li><strong>Marriage to Joanna Goad (~1744):</strong> Often misspelled <em>Goode</em> in later books, primary Virginia probate abstracts align her with <strong>John Goad</strong> (b. 1700, Richmond Co.; d. 1771, Bedford Co.), whose son-in-law John Cock neighbored Valentine on Smith's Creek. Their son <strong>John Sevier</strong> was born September 23, 1745.</li>
-        <li><strong>Confirmed Literacy (1754):</strong> In a Virginia General Court bond proved <strong>October 22, 1754</strong> (<em>Richards, &amp;c., vs. Sevier</em>, Chalkley Vol. I), Valentine Sevier signed by <strong>autograph signature</strong> — not an <code>X</code> mark — right alongside prominent Fredericksburg merchants and gentry (Fielding Lewis, James Hunter, Henry Willis). Augusta County court orders also show him holding a tavern ("ordinary") license, rebuilding a mill, keeping indentured servants, and settling a dispute over books.</li>
-        <li><strong>929 Acres of Land in 1749:</strong> Two original Library of Virginia ledger scans show him securing major Shenandoah Valley tracts on Smith's Creek and Long Meadow — spelled <code>Valantine Savier</code> by Lord Fairfax's clerk in July and <code>Valentine Severe</code> by King George II's Crown clerk seven weeks later!</li>
-      </ul>
+      <p>
+        As for Margaret Gibson, she wasn't Valentine's wife (the clerk called her "ye woman") and she never appeared at the 1731 Old Bailey trial. Single women on the frontier rarely paid survey fees to turn a 50-acre certificate into a patent, so they routinely sold or assigned their certificates in open court to land-hungry neighbors like Valentine, just as six more neighbors assigned their certificates to him for his 1749 patent.
+      </p>
+      <p>
+        From 1742 forward, a lively, remarkably well-documented American life unfolds. That same year, <em>Volante Severe</em> appears on the Augusta County militia roll in Capt. John McDowell's company. Around 1744 he married <strong>Joanna Goad</strong> (often misspelled <em>Goode</em> in later books; primary Virginia probate records align her with John Goad of Richmond and Bedford Counties, whose son-in-law John Cock neighbored Valentine on Smith's Creek), and on September 23, 1745 their son <strong>John Sevier</strong> was born.
+      </p>
+      <p>
+        Valentine was no illiterate backwoods drifter. Augusta County court orders show him holding a tavern ("ordinary") license, rebuilding a mill, keeping indentured servants, and even settling a dispute over books. In a Virginia General Court bond proved on <strong>October 22, 1754</strong> (<em>Richards &amp;c. vs. Sevier</em>, Chalkley Vol. I), he signed his name by <strong>autograph signature</strong>, not an X mark, right beside prominent Fredericksburg gentry like Fielding Lewis and James Hunter. By the summer of 1749, two original Library of Virginia land ledgers show him patenting <strong>929 acres</strong> across Smith's Creek and the Long Meadow, spelled <em>Valantine Savier</em> by Lord Fairfax's clerk in July and <em>Valentine Severe</em> by King George II's Crown clerk seven weeks later. Eventually, the family followed the Great Wagon Road 270 miles southwest to the Watauga settlement in East Tennessee, where Valentine died in December 1803.
+      </p>
     </div>
 
     <div class="wide">
       <div class="map-box">
         <div class="map-head">
-          <h4>Map 2 · Virginia to East Tennessee (1731–1803) — Documented Trail vs. Open Hypotheses</h4>
-          <span>Solid Green = Documented 1742–1803 · Dotted Blue &amp; Dashed Ochre = Unproved Arrival Hypotheses · Click to Zoom</span>
+          <h4>Map 2 · Virginia to East Tennessee (1731–1803)</h4>
+          <span>Solid green = documented 1742–1803 trail · Dotted blue &amp; dashed ochre = unproved arrival paths · Click to zoom</span>
         </div>
-        <img class="map-zoom-img" src="dossier_assets/maps/map_virginia_tennessee_frontier.svg" alt="Map from Virginia to East Tennessee showing documented solid green frontier trail from Orange County to Smith's Creek and Watauga, dotted blue unproved 1731 Rappahannock landing, and dashed ochre 1881 Baltimore legend" data-zoom="Map 2: Solid green marks Valentine Sevier's verified 1742–1803 frontier trail (Orange Co. 1742 → Smith's Creek/Shenandoah Valley 1742–65 → ~270 mi down the Great Wagon Road to Watauga/Elizabethton, TN, d. Dec 1803). Dotted blue marks the unproved 1731 Rappahannock convict-ship hypothesis (per TNA C 11/1851/26); dashed ochre marks Draper's uncorroborated 1881 Baltimore legend.">
+        <img class="map-zoom-img" src="dossier_assets/maps/map_virginia_tennessee_frontier.svg" alt="Map from Virginia to East Tennessee showing documented solid green frontier trail from Orange County to Smith's Creek and Watauga, dotted blue unproved 1731 Rappahannock landing, and dashed ochre 1881 Baltimore legend" data-zoom="Map 2: Solid green marks Valentine Sevier's documented 1742–1803 frontier trail (Orange Co. 1742 → Smith's Creek/Shenandoah Valley 1742–65 → ~270 mi down the Great Wagon Road to Watauga/Elizabethton, TN, d. Dec 1803). Dotted blue marks the unproved 1731 Rappahannock convict-ship hypothesis (per TNA C 11/1851/26); dashed ochre marks Draper's uncorroborated 1881 Baltimore legend.">
       </div>
 
       <div class="ink-exhibit">
         <div class="ink-head">
-          <div class="ink-title">Exhibit 3 · July 21, 1749 (O.S.) — Lord Fairfax Grants 370 Acres to "Valantine Savier"</div>
+          <div class="ink-title">Exhibit 3 · July 21, 1749 — Lord Fairfax Grants 370 Acres to "Valantine Savier"</div>
           <div class="ink-meta">
             <span class="tier-badge ink">Manuscript Scan</span>
             <span>Library of Virginia · Northern Neck Grants G, p. 232</span>
@@ -1427,26 +1413,26 @@
         <div class="decoder-grid">
           <div class="dec-item">
             <span class="dec-num">1</span> <span class="dec-raw">Valantine Savier</span>
-            <span class="dec-en">Fairfax's clerk spelled the exact same Shenandoah settler <strong>Savier</strong> five times on this page (switching from <em>Valantine</em> to <em>Valentine</em> below).</span>
+            <span class="dec-en">Fairfax's clerk spelled him <strong>Savier</strong> five times on this page, echoing the exact same spelling English clerks had used on Thomas Sevier since 1680.</span>
           </div>
           <div class="dec-item">
             <span class="dec-num sage">2</span> <span class="dec-raw">County of Augusta</span>
-            <span class="dec-en">Huge western frontier county carved out of Orange County — covering today's New Market / Rockingham County area.</span>
+            <span class="dec-en">The vast western frontier county carved out of Orange County, spanning today's New Market and Rockingham County area.</span>
           </div>
           <div class="dec-item">
             <span class="dec-num ochre">3</span> <span class="dec-raw">Smiths Creek</span>
-            <span class="dec-en">The exact Shenandoah Valley home tract where Gov. John Sevier grew up.</span>
+            <span class="dec-en">370 acres along the Shenandoah Valley stream where Gov. John Sevier grew up.</span>
           </div>
         </div>
         <div class="ink-foot">
-          <span>Quitrent: 1 shilling sterling per 50 acres payable at Michaelmas; "Royal Mines Excepted."</span>
-          <button class="fullpage-btn" data-full="dossier_assets/full/full_1749_LVA_NN_G232.jpg" data-cap="Full ledger page: Library of Virginia, Northern Neck Grants G, p. 232 (21 July 1749 O.S.).">View Full 1749 Ledger Page</button>
+          <span>Original TIFF at Library of Virginia: <a href="https://image.lva.virginia.gov/LONN/NN-5/292-2/292_0329.tif" target="_blank" rel="noopener">Northern Neck Grants G, p. 232</a></span>
+          <button class="fullpage-btn" data-full="dossier_assets/full/full_1749_LVA_NN_G232.jpg" data-cap="Full ledger page: Library of Virginia, Northern Neck Grants G, p. 232 (21 July 1749 O.S.).">View Full 1749 Ledger</button>
         </div>
       </div>
 
       <div class="ink-exhibit">
         <div class="ink-head">
-          <div class="ink-title">Exhibit 4 · September 5, 1749 (O.S.) — Crown Patent for 375 Acres to "Valentine Severe"</div>
+          <div class="ink-title">Exhibit 4 · September 5, 1749 — Crown Patent for 375 Acres to "Valentine Severe"</div>
           <div class="ink-meta">
             <span class="tier-badge ink">Manuscript Scan</span>
             <span>Library of Virginia · Land Office Patents 27, p. 378</span>
@@ -1458,16 +1444,16 @@
         <div class="decoder-grid">
           <div class="dec-item">
             <span class="dec-num wax">1</span> <span class="dec-raw">Valentine Severe / 375 Acres</span>
-            <span class="dec-en">Seven weeks after Fairfax wrote <em>Savier</em>, the Crown clerk in Williamsburg wrote <strong>Severe</strong> for the same man — echoing English phonetic spelling.</span>
+            <span class="dec-en">Just seven weeks after Fairfax wrote <em>Savier</em>, King George II's clerk in Williamsburg wrote <strong>Severe</strong> for the same man (followed right on p. 379 by another 184-acre grant).</span>
           </div>
           <div class="dec-item">
-            <span class="dec-num">2</span> <span class="dec-raw">Six Persons + 10 Shillings</span>
-            <span class="dec-en">Paid for by 10 shillings sterling plus six purchased/assigned headrights: <em>John Lightfoot, Samuel M[or/er]efield, Samuel Swording [?], Elizabeth Overington [?], Henry Upton, and Mary Upton</em> (bracketed readings tentative in the manuscript).</span>
+            <span class="dec-num">2</span> <span class="dec-raw">Six headrights + 10 shillings</span>
+            <span class="dec-en">Shows how Valentine assembled frontier land: ten shillings cash plus six assigned importation certificates (<em>John Lightfoot, Samuel M[or/er]efield, Samuel Swording [?], Elizabeth Overington [?], Henry Upton, and Mary Upton</em>).</span>
           </div>
         </div>
         <div class="ink-foot">
-          <span>Issued in the name of King George II under acting Virginia governor Thomas Lee.</span>
-          <button class="fullpage-btn" data-full="dossier_assets/full/full_1749_LVA_Patent27_p378.jpg" data-cap="Full ledger page: Library of Virginia, Land Office Patents 27, p. 378 (5 September 1749 O.S.).">View Full 1749 Patent Page</button>
+          <span>Original TIFF at Library of Virginia: <a href="https://image.lva.virginia.gov/LONN/LO-1/025/025_0390.tif" target="_blank" rel="noopener">Patents Book 27, p. 378</a></span>
+          <button class="fullpage-btn" data-full="dossier_assets/full/full_1749_LVA_Patent27_p378.jpg" data-cap="Full ledger page: Library of Virginia, Land Office Patents 27, p. 378 (5 September 1749 O.S.).">View Full 1749 Patent</button>
         </div>
       </div>
     </div>
@@ -1476,10 +1462,10 @@
   <!-- PART VI -->
   <section class="chapter" id="verdict">
     <div class="prose">
-      <div class="ch-num">Part VI · Total Transparency</div>
-      <h2>What's Verified, What's Still Open — and What We Do Next</h2>
+      <div class="ch-num">Part VI · Keeping the Scorecard Clear</div>
+      <h2>What We Saw With Our Own Eyes — and What's Still in London</h2>
       <p class="lead">
-        Good family history draws a bright line between what we have actually seen in original records and what still sits in an archive waiting to be pulled.
+        Before we pull the final unpublished pages from London, here is everything we have checked directly in scans, everything resting on scholarly editions, and the handful of original records still waiting to be inspected.
       </p>
     </div>
 
@@ -1489,23 +1475,23 @@
           <span class="tier-badge ink">Inspected in Scans</span>
           <h4>Verified Directly in Images</h4>
           <ul>
-            <li>1791 Peale portrait of Gov. John Sevier (<code>THS 1.849</code>)</li>
+            <li>1791 Charles Willson Peale portrait of Gov. John Sevier (<code>THS 1.849</code>)</li>
             <li>4 authenticated John Sevier autographs (1798–1813, TSLA/UTK)</li>
             <li>18 Oct 1851 <em>National Intelligencer</em> reprint (LOC)</li>
-            <li>1474 Salehurst <code>Syuyer</code> &amp; 1611 Tower Hill <code>Sevear</code> rolls (AALT)</li>
-            <li>1749 Virginia Fairfax Grant (<code>Savier</code>) &amp; Crown Patent (<code>Severe</code>)</li>
-            <li>5 Dutch AI misreads rejected by eye (<code>Freeman senior</code>, <code>Texier</code>, <code>Teyler</code>, <code>Bevier</code>, <code>Xavide</code>)</li>
+            <li>1474 Salehurst <em>Syuyer</em> &amp; 1611 Tower Hill <em>Sevear</em> court rolls (AALT)</li>
+            <li>1749 Virginia Fairfax Grant (<em>Savier</em>) &amp; Crown Patent (<em>Severe</em>)</li>
+            <li>5 Dutch AI misreads rejected by eye (<em>Freeman senior, Texier, Teyler, Bevier, Xavide</em>)</li>
           </ul>
         </div>
         <div class="trust-card">
           <span class="tier-badge print">Printed Transcripts &amp; Indexes</span>
           <h4>Trusted Scholarly Editions</h4>
           <ul>
-            <li>1839 Col. George W. Sevier ("from England") &amp; 1851 A. W. Putnam in Draper Calendar</li>
+            <li>1839 Col. George W. Sevier ("from England") &amp; 1851 Putnam in Draper Calendar</li>
             <li>1731 Old Bailey trial <code>t17310428-16</code> &amp; judgment <code>s17310428-1</code> (XML 7.2)</li>
             <li>1742 Chancery ledger <code>TNA C 11/1851/26</code> (<em>Forward v. Loney</em>, ship <em>Smith</em>)</li>
-            <li>1677–1701 Parliamentary journals (<code>Thomas Sevier alias Savier</code>, BHO)</li>
-            <li>1715–21 Clerkenwell Harleian registers (image-checked) &amp; 1754 Chalkley literacy</li>
+            <li>1677–1701 Parliamentary journals (<em>Thomas Sevier alias Savier</em>, BHO)</li>
+            <li>1715–21 Clerkenwell Harleian registers &amp; 1754 Chalkley literacy</li>
             <li>1881/1911 UK Census (GBNames) &amp; 1.2M+ non-criminal base-rate sweep</li>
           </ul>
         </div>
@@ -1515,9 +1501,9 @@
           <ul>
             <li>Unpublished 109-name Kew payment warrant <code>TNA T 53/36, pp. 138–139</code></li>
             <li>Original LMA register images: St. Giles Cripplegate (1709–13) &amp; Clerkenwell (1715–21)</li>
-            <li>Original 28 May 1742 Orange Co. Order Book 3, p. 159 (verbatim wording)</li>
-            <li>Original 4 Sep 1684 Salehurst, Sussex register (ESRO / The Keep)</li>
-            <li>Licensed Coldham convict indexes, Guildhall Landing Certificates (1718–36) &amp; London Lives poor-law records</li>
+            <li>Original 28 May 1742 Orange Co. Order Book 3, p. 159 microfilm</li>
+            <li>Original 4 Sep 1684 Salehurst, Sussex parish register (ESRO / The Keep)</li>
+            <li>Licensed Coldham convict indexes, Guildhall Landing Certificates &amp; London Lives poor-law papers</li>
           </ul>
         </div>
       </div>
@@ -1525,69 +1511,69 @@
 
     <div class="prose">
       <div class="order-box">
-        <div class="eyebrow">Next Archival Step · The National Archives (Kew)</div>
-        <h3>What the Unpublished 1731 Treasury Payment Warrant Can (and Can't) Settle</h3>
+        <div class="eyebrow">Next Archival Step · The National Archives (Kew, London)</div>
+        <h3>Two Unpublished Pages in Kew — and What Each Result Would Mean</h3>
         <p>
-          The printed <em>Calendar of Treasury Books and Papers</em> (12 Oct 1731 O.S.) summarizes Jonathan Forward's £545 payment for <strong>"Transporting 109 felons named in detail"</strong> — but left out the 109 names. They survive only in an undigitized manuscript volume at The National Archives (Kew), <a href="https://discovery.nationalarchives.gov.uk/details/r/C1800695" target="_blank" rel="noopener">piece <code>T 53/36</code></a>. Notice this is a <strong>Treasury payment warrant</strong> (not a disembarkation manifest), so let's state up front what each possible result would mean:
+          The printed Treasury calendar for October 12, 1731 notes Jonathan Forward's £545 payment for <strong>"Transporting 109 felons named in detail,"</strong> then skips the 109 names. They survive only in an undigitized manuscript ledger at The National Archives (<a href="https://discovery.nationalarchives.gov.uk/details/r/C1800695" target="_blank" rel="noopener">piece <code>T 53/36</code></a>). Because this is a <strong>Treasury payment warrant</strong> rather than a Virginia disembarkation roll, here is what each outcome would tell us:
         </p>
 
         <table class="outcome-table">
           <thead>
             <tr>
-              <th>If Kew Copy Shows…</th>
-              <th>What It Means for Our Story</th>
+              <th>If the Kew pages show…</th>
+              <th>What it means for the story</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Valentine Seveer / Seaver</strong> on Oct 1731 warrant (pp. 138–139) <em>or</em> Jan 1732 warrant (pp. 211–213)</td>
-              <td>Strongly upgrades the identification: confirms our 1731 Old Bailey convict actually embarked for Virginia (and if <strong>Margaret Gibson</strong> also appears on the same list, explains their shared 1742 Orange County entry!). Still requires a Virginia-side bridge for 100% proof.</td>
+              <td><strong>Valentine Seveer / Seaver</strong> on the Oct 1731 warrant (pp. 138–139) or Jan 1732 warrant (pp. 211–213)</td>
+              <td>Confirms our 1731 Old Bailey prisoner actually sailed for Virginia, sharply strengthening the link (and if <strong>Margaret Gibson</strong> sits on the same warrant, it would explain their shared 1742 Virginia court appearance!). A Virginia-side link would still be needed for 100% proof.</td>
             </tr>
             <tr>
-              <td><strong>Not listed</strong> in either <code>T 53/36</code> warrant</td>
-              <td>Does <em>not</em> automatically rule out transportation (other county shipments, Maryland voyages, or a death/pardon in Newgate remain possible — checking co-convicts <em>Robert Sharp</em> and <em>William Simpson</em> tells us whether the April 1731 batch sailed on that warrant).</td>
+              <td><strong>Not listed</strong> on either <code>T 53/36</code> warrant</td>
+              <td>Doesn't rule out transportation by itself — he could have sailed on a county or Maryland shipment, died in Newgate, or been pardoned. Checking co-convicts <em>Robert Sharp</em> and <em>William Simpson</em> will tell us whether the April 1731 batch sailed on that warrant at all.</td>
             </tr>
           </tbody>
         </table>
 
         <div class="order-code" id="kew-spec">Repository: The National Archives (Kew, London)
 Reference: T 53/36 (Catalogue ID: C1800695 — King's Warrant Books, 1731–1733, Not Digitised)
-Primary Pages: pp. 138–139 (Warrant dated 12 October 1731 O.S. to Jonathan Forward, £545 for 109 felons to Virginia; secondary indexes key this to ship Smith, Capt. William Loney)
+Primary Pages: pp. 138–139 (Warrant dated 12 October 1731 O.S. to Jonathan Forward, £545 for 109 felons to Virginia; keyed to ship Smith, Capt. William Loney)
 Backup Pages (same volume): pp. 211–213 (Warrant dated 17 January 1731/32 O.S. to Jonathan Forward, £460 for 92 Newgate &amp; county felons; keyed to ship Forward, Capt. George Buckeridge)
-Target Names: Valentine Seveer / Valentia Seaver / Valentine Sevier / Valentine Severe — PLUS check Margaret Gibson &amp; co-convicts Robert Sharp, Mary Smith, William Simpson.</div>
+Target Names: Valentine Seveer / Valentia Seaver / Valentine Sevier / Valentine Severe — plus check Margaret Gibson and co-convicts Robert Sharp, Mary Smith, William Simpson.</div>
         <button class="copy-btn" id="copy-kew">Copy Kew Order Details</button>
       </div>
 
       <div class="context-note">
-        <strong>High-yield leads we can pursue even while Kew is backlogged:</strong> (1) View the original <strong>St. Giles-without-Cripplegate (1709–13)</strong> and <strong>St. James Clerkenwell (1715–21)</strong> parish register images (available via Ancestry Library Edition / Findmypast / LMA) to settle the gardener-vs-wheelwright and 1718-vs-1721 questions in one sitting; (2) search <strong>London Lives</strong> in a regular browser for poor-law settlement examinations naming John Sevier's English home parish (Sussex vs. Somerset); (3) pull <strong>Orange County Order Book 3, p. 159</strong> verbatim on FamilySearch; and (4) ask the FTDNA Sevier project admin about the earliest known ancestor of the French kit on <code>R-FTC30910</code> and compare Y-DNA against documented English <em>Sivyer / Sevier</em> lines.
+        <strong>Other promising threads to pull next:</strong> viewing the original <strong>St. Giles-without-Cripplegate (1709–13)</strong> and <strong>St. James Clerkenwell (1715–21)</strong> register images (via Ancestry Library Edition or Findmypast) to untangle the gardener-vs-wheelwright and 1718-vs-1721 questions in one sitting; searching <strong>London Lives</strong> in a standard browser for poor-law settlement papers naming John Sevier's home county; pulling <strong>Orange County Order Book 3, p. 159</strong> on FamilySearch; and checking with the FTDNA Sevier project admin about the earliest known ancestor of the French kit on <code>R-FTC30910</code>.
       </div>
     </div>
   </section>
 
   <!-- BEHIND THE SCENES APPENDIX -->
-  <section class="chapter" id="receipts" style="padding-top:30px;">
+  <section class="chapter" id="receipts" style="padding-top:32px;">
     <div class="prose">
       <div class="ch-num">Appendix · Show the Receipts</div>
-      <h2>Behind the Scenes: Data, Controls &amp; Honest Dead Ends</h2>
+      <h2>Behind the Scenes: Numbers, Traps &amp; Dead Ends</h2>
       <p style="font-size:15.5px; color:var(--ink-2);">
-        Curious how we tested name rarity outside criminal court, caught AI handwriting traps, or handled blocked archives? Open any drawer below.
+        Want the full statistical sweep, the handwriting misreads we caught before they fooled us, or the portals that blocked automated search? Open any drawer below.
       </p>
 
       <details class="drawer">
         <summary>How We Tested Name Rarity Across 1.2 Million+ Non-Criminal Records (and 66.4M Parish Entries)</summary>
         <div class="drawer-body">
           <p>
-            To make sure <em>Valentine Sevier</em> wasn't only rare inside a felony court — and to test whether any rival <em>Valentine Sevier</em> married, voted, went insolvent, or died in London after 1731 — we measured both names across eight independent non-criminal English &amp; London corpora (stripping out all English-adjective <em>"severe"</em> false positives):
+            To make sure <em>Valentine Sevier</em> wasn't only rare inside a felony court — and to see if any rival Valentine Sevier married, voted, went insolvent, or died in London after 1731 — we measured both names across eight non-criminal English and London corpora (scrubbing out every English-adjective "severe" false hit):
           </p>
           <ul>
-            <li><strong>1695 City of London Census (<em>Within the Walls</em>, BHO):</strong> ~59,196 named residents → 18 <em>Valentines</em> (0.0304%, 1 in 3,289), <strong>0</strong> exact <em>Seviers</em>, <strong>0</strong> <em>Valentine Seviers</em>.</li>
-            <li><strong>Hearth Tax Digital (1662–1674, London &amp; SE England):</strong> 394,123 taxpayer entries → 119 <em>Valentines</em> (0.0302%, 1 in 3,312), <strong>0</strong> exact <em>Seviers</em>, <strong>0</strong> <em>Valentine Seviers</em>.</li>
-            <li><strong>TNA Civil Suits &amp; Wills (<code>PROB 11</code> + Chancery <code>C 5–C 12</code> + <code>B 3</code>, 1660–1760):</strong> 721,786 name-indexed records → 788 <em>Valentines</em> (0.109%), 37 verified <em>Sevier*</em> records (0.0051%, 1 in 19,508), <strong>0</strong> <em>Valentine Seviers</em>.</li>
-            <li><strong><em>The London Gazette</em> (1665–1760):</strong> 27,980 notices (insolvent debtors, bankrupts &amp; officers; all 35 post-1731 <em>Valentine</em> notices individually read) → <strong>0</strong> clean <em>Seviers</em>, <strong>0</strong> <em>Valentine Seviers</em>.</li>
-            <li><strong>52 Printed London Parish Registers, Marriage Licences &amp; Musgrave's Obituary (IA, 78.4M chars):</strong> 677 <em>Valentines</em> vs. 190,973 <em>Johns</em> (1 in 282 <em>Johns</em>); 8 London <em>Sevier*</em> entries (1660–1760); <strong>0</strong> <em>Valentine Seviers</em>. Also confirmed 0 Seviers and 0 Thomas/Elizabeth Pritchards across 208 years of St. Michael's Cornhill registers (1546–1754).</li>
-            <li><strong>London Poll Books (1710, 1722), Trade Directories (1677–1760), <em>Historical Register</em> (1716–38), <em>Gentleman's Magazine</em> (1731–60) &amp; Oxbridge Alumni:</strong> <strong>0</strong> <em>Valentine Seviers</em>.</li>
-            <li><strong>FreeREG Anglican Parishes (66,384,636 records nationwide, Soundex 1600–1800):</strong> <strong>0</strong> true <em>Valentine Sevier*</em> hits; across 7 core counties (1660–1760), <strong>0 of 210</strong> English <em>Sevier/Sivyer/Sever</em> parish entries bore the given name <em>Valentine</em> (combined with TNA &amp; Harleian London: <strong>0 / 234</strong> — noting that St. Giles-without-Cripplegate itself is not indexed in FreeREG!).</li>
-            <li><strong>Honest coverage limits:</strong> St. Giles-without-Cripplegate sat outside the 1695 City walls and isn't in FreeREG; full digitized LMA Anglican registers (Ancestry/Findmypast), City Freedom Papers (<code>COL/CHD/FR/02</code>), TNA <code>IR 1</code> stamp-duty apprenticeships, and WAF-blocked <em>London Lives</em> remain outside free automated reach.</li>
+            <li><strong>1695 City of London Census (<em>Within the Walls</em>, BHO):</strong> ~59,196 residents → 18 <em>Valentines</em> (0.0304%, 1 in 3,289), 0 exact <em>Seviers</em>, 0 <em>Valentine Seviers</em>.</li>
+            <li><strong>Hearth Tax Digital (1662–1674, London &amp; SE England):</strong> 394,123 taxpayers → 119 <em>Valentines</em> (0.0302%, 1 in 3,312), 0 exact <em>Seviers</em>, 0 <em>Valentine Seviers</em>.</li>
+            <li><strong>TNA Civil Suits &amp; Wills (<code>PROB 11</code> + Chancery <code>C 5–C 12</code> + <code>B 3</code>, 1660–1760):</strong> 721,786 name-indexed records → 788 <em>Valentines</em> (0.109%), 37 verified <em>Sevier*</em> records (0.0051%, 1 in 19,508), 0 <em>Valentine Seviers</em>.</li>
+            <li><strong><em>The London Gazette</em> (1665–1760):</strong> 27,980 notices (insolvent debtors, bankrupts, officers; all 35 post-1731 <em>Valentine</em> notices read individually) → 0 clean <em>Seviers</em>, 0 <em>Valentine Seviers</em>.</li>
+            <li><strong>52 Printed London Parish Registers, Marriage Licences &amp; Musgrave's Obituary (IA, 78.4M chars):</strong> 677 <em>Valentines</em> vs. 190,973 <em>Johns</em> (1 in 282 <em>Johns</em>); 8 London <em>Sevier*</em> entries (1660–1760); 0 <em>Valentine Seviers</em>. Also confirmed 0 Seviers and 0 Thomas/Elizabeth Pritchards across 208 years of St. Michael's Cornhill registers (1546–1754).</li>
+            <li><strong>London Poll Books (1710, 1722), Trade Directories (1677–1760), <em>Historical Register</em> (1716–38), <em>Gentleman's Magazine</em> (1731–60) &amp; Oxbridge Alumni:</strong> 0 <em>Valentine Seviers</em>.</li>
+            <li><strong>FreeREG Anglican Parishes (66,384,636 records nationwide, Soundex 1600–1800):</strong> 0 true <em>Valentine Sevier*</em> hits; across 7 core counties (1660–1760), 0 of 210 English <em>Sevier/Sivyer/Sever</em> parish entries bore the name <em>Valentine</em> (combined with TNA &amp; Harleian London: 0 of 234 — noting that St. Giles-without-Cripplegate itself is not indexed in FreeREG).</li>
+            <li><strong>Coverage limits:</strong> St. Giles-without-Cripplegate sat outside the 1695 City walls and isn't in FreeREG; full digitized LMA Anglican registers (Ancestry/Findmypast), City Freedom Papers (<code>COL/CHD/FR/02</code>), TNA <code>IR 1</code> stamp-duty apprenticeships, and bot-blocked <em>London Lives</em> remain outside free automated reach.</li>
           </ul>
         </div>
       </details>
@@ -1596,22 +1582,22 @@ Target Names: Valentine Seveer / Valentia Seaver / Valentine Sevier / Valentine 
         <summary>Why We Never Trusted Automated Handwriting Search Without Checking the Ink</summary>
         <div class="drawer-body">
           <p>
-            Early in our search, we ran an automated sweep across 27 Dutch and Atlantic handwritten archives (Amsterdam, Leiden, Rotterdam, West India Company). The handwriting-recognition (HTR) engine flagged 9 candidate hits for <em>"Sevier"</em> and <em>"Xavier."</em> We pulled the top <strong>5 of 9</strong> scans for direct visual inspection (the remaining 4 lower-scoring leads were not pursued) — and all <strong>5 of 5 inspected scans turned out to be computer misreadings</strong>:
+            Early in our search, an automated sweep across 27 Dutch and Atlantic handwritten archives (Amsterdam, Leiden, Rotterdam, West India Company) flagged 9 candidate hits for "Sevier" and "Xavier." We pulled the top 5 of 9 scans to look at the handwriting directly (the 4 weaker leads weren't pursued) — and all 5 turned out to be computer misreadings that a human eye catches in seconds:
           </p>
           <div class="fp-pair">
             <div class="fp-card">
               <img src="dossier_assets/crop_1654_AMS_FreemanSenior_FP.jpg" alt="1654 Amsterdam notarial bill reading Freeman senior" data-zoom="Amsterdam Notarial Archive inv. 1893 (May 1654): HTR read 'Freeman sevier'. Look right at the ink — it is a London bill of exchange for 'mr Jn° Freeman senior'.">
-              <h5>HTR read "Freeman sevier" → Ink says <code>Freeman senior</code></h5>
-              <p>On a 1654 London bill of exchange in Amsterdam, handwritten <code>ni+or</code> fooled the text-recognition engine into reading <code>vi+er</code>.</p>
+              <h5>Computer read "Freeman sevier" → Ink says <em>Freeman senior</em></h5>
+              <p>On a 1654 London bill of exchange in Amsterdam, handwritten <em>ni+or</em> fooled the recognition engine into seeing <em>vi+er</em>.</p>
             </div>
             <div class="fp-card">
               <img src="dossier_assets/crop_1756_AMS_JeanTexier_FP.jpg" alt="1756 Amsterdam notarial act reading Jean Texier" data-zoom="Amsterdam Notarial Archive inv. 10475 (1756): HTR read 'Jean Sevier'. In the ink, the French cursive capital 'T' and crossed 'x' spell 'Jean Texier'.">
-              <h5>HTR read "Jean Sevier" → Ink says <code>Jean Texier</code></h5>
-              <p>In a 1756 Amsterdam contract, a French cursive <strong>T</strong> and crossed <strong>x</strong> tricked the HTR model into seeing <code>S</code> and <code>v</code>.</p>
+              <h5>Computer read "Jean Sevier" → Ink says <em>Jean Texier</em></h5>
+              <p>In a 1756 Amsterdam contract, a sweeping French cursive <strong>T</strong> and crossed <strong>x</strong> tricked the model into reading <em>S</em> and <em>v</em>.</p>
             </div>
           </div>
-          <p style="font-size:14px; margin:8px 0 0;">
-            The other three inspected Dutch hits fell the same way: <em>"Jacob Thomas sevier"</em> (1720) read <strong>Jacob Thomas Teyler</strong> (confirmed four lines later in Dutch); <em>"Samuel Sevier"</em> (1746 Kingston, NY) was <strong>Samuel Bevier</strong> of the New Paltz Huguenot <em>Bevier</em> family; and <em>"Jan Xavier"</em> (1674 Leiden) had a curved Dutch <strong>d</strong> reading <strong>Jan Xavide/Xavido</strong>. Automated search finds the haystack — direct inspection (and human paleographer confirmation on tough hands) is what separates real evidence from ghosts.
+          <p style="font-size:14.2px; margin:8px 0 0;">
+            The other three inspected scans fell the exact same way: "Jacob Thomas sevier" (1720) was <strong>Jacob Thomas Teyler</strong>; "Samuel Sevier" (1746 Kingston, NY) was <strong>Samuel Bevier</strong> of the New Paltz Huguenot family; and "Jan Xavier" (1674 Leiden) had a curved Dutch <em>d</em> spelling <strong>Jan Xavide/Xavido</strong>. Automated search finds the haystack; reading the actual ink separates real ancestors from ghosts.
           </p>
         </div>
       </details>
@@ -1620,12 +1606,12 @@ Target Names: Valentine Seveer / Valentia Seaver / Valentine Sevier / Valentine 
         <summary>Debunked Rumors, Blocked Portals &amp; Prior Researcher Credits</summary>
         <div class="drawer-body">
           <ul>
-            <li><strong>The "1738 Old Bailey crime" rumor is false:</strong> We swept all 358 Old Bailey trials of 1738 (plus Jan–Feb 1739). Zero Valentine Seviers appear — the online rumor spliced two unrelated 1738 defendants: <em>Valentine Kelly</em> (Jan 1738) and <em>Rebecca Seveire</em> (Dec 1738).</li>
+            <li><strong>The "1738 Old Bailey crime" rumor is false:</strong> Across all 358 Old Bailey trials of 1738 (plus Jan–Feb 1739), zero Valentine Seviers appear. The online rumor accidentally spliced two unrelated 1738 defendants: <em>Valentine Kelly</em> (Jan 1738) and <em>Rebecca Seveire</em> (Dec 1738).</li>
             <li><strong>"Valencia" in 1571 London Huguenot lists isn't Spain:</strong> In Tudor English stranger returns, <em>Valencia</em> meant <strong>Valenciennes</strong> in Flanders/northern France, not Valencia, Spain.</li>
-            <li><strong>"1739 at William Clark's house" is unverified:</strong> No primary Virginia court record has been located supporting a 1739 sighting; our earliest verified Virginia record remains 28 May 1742.</li>
+            <li><strong>"1739 at William Clark's house" is unverified:</strong> No primary Virginia court record has been located supporting a 1739 sighting; our earliest verified Virginia date remains May 28, 1742.</li>
             <li><strong>Wheelwrights' guild loss:</strong> The Worshipful Company of Wheelwrights lost all membership and apprenticeship books from 1670–1766 during the WWII Blitz.</li>
-            <li><strong>Portals blocked to automated searches:</strong> Spain's PARES, France's Gallica BnF, London's ROLLCO guild portal, <em>London Lives</em> (HTTP 403), Colonial Williamsburg's <em>Virginia Gazette</em> portal (swept 215 issues via Internet Archive mirror instead), and restricted Coldham IA volumes.</li>
-            <li><strong>Credit to earlier researchers:</strong> Public WikiTree discussions by Douglas Moore and April Payne flagged the 1731 Old Bailey record in June 2024; this note independently verifies, corrects, and expands the primary evidence without claiming first discovery.</li>
+            <li><strong>Portals blocked to automated searches:</strong> Spain's PARES, France's Gallica BnF, London's ROLLCO guild portal, <em>London Lives</em>, Colonial Williamsburg's <em>Virginia Gazette</em> portal (swept 215 issues via Internet Archive mirror instead), and restricted Coldham volumes.</li>
+            <li><strong>Credit to earlier researchers:</strong> Public WikiTree discussions by Douglas Moore and April Payne flagged the 1731 Old Bailey trial in June 2024; this note independently checks, corrects, and expands the primary evidence without claiming first discovery.</li>
           </ul>
         </div>
       </details>
@@ -1636,7 +1622,7 @@ Target Names: Valentine Seveer / Valentia Seaver / Valentine Sevier / Valentine 
 <footer>
   <div class="wide">
     <p>
-      <strong>Living Research Note · Last updated December 19, 2026 (Pass 3):</strong> Prepared by David Drew &amp; Hermes Agent, incorporating an independent editorial audit (Claude Fable 5.2) and 773 logged archival citations. <strong>Corrections, additional documents, and human paleographer checks on our medieval/colonial transcriptions are warmly welcome.</strong>
+      <strong>About This Note · Updated December 20, 2026:</strong> Prepared by David Drew with AI research assistance (Hermes Agent) to search digitized archives, catalogues, and manuscript scans. Every exhibit links back to its underlying source so family members, historians, and paleographers can check our readings for themselves; corrections and new leads are always welcome.
     </p>
     <p>
       <strong>Image &amp; Archive Credits:</strong> Gov. John Sevier portrait by Charles Willson Peale (1791), Tennessee Historical Society / Tennessee State Museum (<code>THS 1.849</code>), via TSLA Digital Tennessee (<code>ID 38261</code>) / Wikimedia Commons (Public Domain); 1798–1813 Sevier autograph letters courtesy of Tennessee State Library &amp; Archives, Tennessee Historical Society, and University of Tennessee, Knoxville Special Collections; 1851 <em>Daily National Intelligencer</em> via Library of Congress (Chronicling America); 1474 &amp; 1611 English court rolls via The National Archives (UK) &amp; Anglo-American Legal Tradition (AALT, Univ. of Houston); 1749 Virginia grants via Library of Virginia; 1731 Old Bailey Proceedings XML 7.2 via Univ. of Sheffield (CC BY-NC 4.0); Amsterdam scans via Stadsarchief Amsterdam; Castillo de Javier &amp; St. Giles-without-Cripplegate photos via Wikimedia Commons (CC BY-SA).
